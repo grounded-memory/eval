@@ -1,0 +1,28 @@
+Memories:
+- Observed 2 occurrences of repeated error: checks. Error codes: margin_violation.
+- Observed 2 occurrences of rework cycle: blind_solve -> editing -> blind_solve. Error codes: answer_mismatch.
+- Observed 2 occurrences of rework cycle: build -> checks -> build. Error codes: margin_violation.
+- Observed 2 occurrences of rework cycle: checks -> build -> checks. Error codes: margin_violation.
+- Observed 2 occurrences of rework cycle: editing -> blind_solve -> editing. Error codes: answer_mismatch.
+- Observed 2 occurrences of repeated error: mismatch. Error codes: ambiguous_stem.
+- checks directly followed build in 5 object-trace transitions.
+- blind_solve directly followed editing in 5 object-trace transitions.
+- build directly followed blind_solve in 3 object-trace transitions.
+- editing directly followed outsourcing_round in 3 object-trace transitions.
+- sources directly followed plan in 3 object-trace transitions.
+- outsourcing_round directly followed prompts in 3 object-trace transitions.
+- prompts directly followed sources in 3 object-trace transitions.
+- editing directly followed blind_solve in 2 object-trace transitions.
+- build directly followed checks in 2 object-trace transitions.
+- Observed this sequence for 2 question objects: draft -> blind_solve.
+- blind_solve directly followed draft in 5 object-trace transitions.
+- mismatch directly followed blind_solve in 3 object-trace transitions.
+- revision directly followed mismatch in 3 object-trace transitions.
+- blind_solve directly followed revision in 3 object-trace transitions.
+Rejected claims:
+- Ungrounded Budget Clause (entity: Concept)
+- Supplier -> missing_entity_ref (relation: CONTRADICTS)
+- Ungrounded Budget Clause (entity: Concept)
+- 보도일시 -> missing_entity_ref (relation: CONTRADICTS)
+- Ungrounded Budget Clause (entity: Concept)
+- Agent -> missing_entity_ref (relation: CONTRADICTS)

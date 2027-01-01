@@ -1,0 +1,326 @@
+[
+  {
+    "item_id": "i-d453dd324b0dbb418d5288f1",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-e2acf72f9e574f7aa0ee89ae",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-93cd59bf5c941cf0dc98d2c1",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-11ce5dd2b45ed1f03139d32c",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-3a578a8ea9488d990bbb2599",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-fc377a4c4a15544dc5e7ce8a",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-3b982ef8daf61a26146d3f31",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-614ff3d719db3ad0ddd1dfb2",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-a2bc372f7412b29347294739",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-29a3b2e95d65a441d58842de",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-35a240ae5af305535ec42e08",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-b3aa7efe4458a885ab9099a4",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-a5e5a5abaefcfad8efc89849",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-a28defe39bf0027312476f57",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-baa80dd488bd64072bcfbe01",
+    "answer_correct": false,
+    "citations_supported": "none",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-7656af7229d4beef3eabedcb",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-fd5166e6451b4cf36123fdf7",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-b02b61c4a3d70628ece66fa2",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-af42e12f3838b3268e944239",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-c4b032ccd7c524a55304317f",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-3aa2e4f90e51f30dc6a7ee39",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-ce177b4e0837b8a3d261a7ab",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-448aaa9e66b2bc5b50c187fc",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-e9c349e03602f8ac10f1bc81",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-e059a0ee9132b63ef16287e4",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-366eb16f508ebad7b7c93acf",
+    "answer_correct": true,
+    "citations_supported": "some",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-654821d07fcd9eb1a7cad415",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-a491f0b2ea1fca65e27a984d",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-43cf2fde24933b83757750a9",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-beb799193f22faf823bed01d",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-434308bc89fa6a688fb5d27b",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-6dadd6c795a76d79bf3c4c06",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-663f1c97956269f0e5d7b875",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-ff50bde4382567b85cabcc97",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-827050a82369b584ff5e9ff0",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-c17af08a1745d6d87e570ddf",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-1c11f735dc713d960c0fd195",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-28f49481a0a04dc427209bdf",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-6c12ace8ae340454cac5b68c",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-62801c4510435a1098ae4334",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-ff01cf99988c24c961b1cd22",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-405cacec877409a977d21e02",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-dc5c0eed8da0365bf89897b9",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-ae270da702f06b90f143262f",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-ae8492171d53434bb88139b9",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-c03987108976e334e2817efd",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-a4161293c4c2e2e3444ea7c8",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-4b22d3081c8eaee95715bd6f",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-74273ca3287d06ca6f4cc69a",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-b8db0672f42d47cc00d4af59",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-436d76e2b83cfe0be037e5ed",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-c30ff46e8026695ff8cda88b",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-e9a1fa6f81f76d1c2dbc2134",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  },
+  {
+    "item_id": "i-a013ac6ededa4e161b3dbd5c",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "Synthetic test vote, not a model response."
+  }
+]

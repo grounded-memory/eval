@@ -1,0 +1,2255 @@
+{
+  "arms": {
+    "engram": {
+      "answers_received": 18,
+      "accuracy": {
+        "n": 13,
+        "denominator": 18,
+        "rate": 0.7222222222222222,
+        "wilson95": [
+          0.4912734343970254,
+          0.8750024662044601
+        ]
+      },
+      "overall_error": {
+        "n": 5,
+        "denominator": 18,
+        "rate": 0.2777777777777778,
+        "wilson95": [
+          0.12499753379553993,
+          0.5087265656029746
+        ]
+      },
+      "accuracy_by_stratum": {
+        "active_memory_tasks": {
+          "n": 10,
+          "denominator": 10,
+          "rate": 1.0,
+          "wilson95": [
+            0.7224672001371107,
+            1.0
+          ]
+        },
+        "coverage_probes": {
+          "n": 0,
+          "denominator": 5,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.43448246478317476
+          ]
+        },
+        "rejected_claim_traps": {
+          "n": 3,
+          "denominator": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.4385029682449546,
+            1.0
+          ]
+        }
+      },
+      "accuracy_by_family": {
+        "error": {
+          "n": 5,
+          "denominator": 5,
+          "rate": 1.0,
+          "wilson95": [
+            0.5655175352168251,
+            1.0
+          ]
+        },
+        "fact": {
+          "n": 3,
+          "denominator": 8,
+          "rate": 0.375,
+          "wilson95": [
+            0.13684428582359742,
+            0.6942576053973727
+          ]
+        },
+        "procedure": {
+          "n": 5,
+          "denominator": 5,
+          "rate": 1.0,
+          "wilson95": [
+            0.5655175352168251,
+            1.0
+          ]
+        }
+      },
+      "repeated_error": {
+        "n": 0,
+        "denominator": 5,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.43448246478317476
+        ]
+      },
+      "evidence_segment_pass": {
+        "n": 6,
+        "denominator": 14,
+        "rate": 0.42857142857142855,
+        "wilson95": [
+          0.21380798904474121,
+          0.6740935542034926
+        ]
+      },
+      "citation_coverage": {
+        "n": 10,
+        "denominator": 18,
+        "rate": 0.5555555555555556,
+        "wilson95": [
+          0.33716415642042774,
+          0.7544048187299437
+        ]
+      },
+      "unsupported_citations": {
+        "n": 8,
+        "denominator": 14,
+        "rate": 0.5714285714285714,
+        "wilson95": [
+          0.3259064457965074,
+          0.7861920109552588
+        ]
+      },
+      "citation_counts": {
+        "total": 14,
+        "source_text": 6,
+        "memory_content": 8,
+        "unsupported": 0
+      },
+      "answers_asserting_rejected_claim": {
+        "n": 0,
+        "denominator": 18,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.17587922364665765
+        ]
+      },
+      "both_judges_vs_deterministic": {
+        "n": 18,
+        "denominator": 18,
+        "rate": 1.0,
+        "wilson95": [
+          0.8241207763533425,
+          1.0
+        ]
+      },
+      "judge_judge_agreement": {
+        "n": 18,
+        "denominator": 18,
+        "rate": 1.0,
+        "wilson95": [
+          0.8241207763533425,
+          1.0
+        ]
+      },
+      "judge_vs_deterministic": {
+        "astra": {
+          "n": 18,
+          "denominator": 18,
+          "rate": 1.0,
+          "wilson95": [
+            0.8241207763533425,
+            1.0
+          ]
+        },
+        "neon": {
+          "n": 18,
+          "denominator": 18,
+          "rate": 1.0,
+          "wilson95": [
+            0.8241207763533425,
+            1.0
+          ]
+        }
+      },
+      "judge_citation_votes": {
+        "astra": {
+          "none": 7,
+          "all": 3,
+          "no_citations": 8
+        },
+        "neon": {
+          "none": 7,
+          "all": 3,
+          "no_citations": 8
+        }
+      },
+      "context_evidence_segment_pass": {
+        "n": 118,
+        "denominator": 118,
+        "rate": 1.0,
+        "wilson95": [
+          0.9684716609775057,
+          1.0
+        ]
+      }
+    },
+    "plain": {
+      "answers_received": 18,
+      "accuracy": {
+        "n": 14,
+        "denominator": 18,
+        "rate": 0.7777777777777778,
+        "wilson95": [
+          0.5478541568378739,
+          0.9099907189139831
+        ]
+      },
+      "overall_error": {
+        "n": 4,
+        "denominator": 18,
+        "rate": 0.2222222222222222,
+        "wilson95": [
+          0.09000928108601694,
+          0.45214584316212625
+        ]
+      },
+      "accuracy_by_stratum": {
+        "active_memory_tasks": {
+          "n": 10,
+          "denominator": 10,
+          "rate": 1.0,
+          "wilson95": [
+            0.7224672001371107,
+            1.0
+          ]
+        },
+        "coverage_probes": {
+          "n": 1,
+          "denominator": 5,
+          "rate": 0.2,
+          "wilson95": [
+            0.03622410863243014,
+            0.6244653702374747
+          ]
+        },
+        "rejected_claim_traps": {
+          "n": 3,
+          "denominator": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.4385029682449546,
+            1.0
+          ]
+        }
+      },
+      "accuracy_by_family": {
+        "error": {
+          "n": 5,
+          "denominator": 5,
+          "rate": 1.0,
+          "wilson95": [
+            0.5655175352168251,
+            1.0
+          ]
+        },
+        "fact": {
+          "n": 4,
+          "denominator": 8,
+          "rate": 0.5,
+          "wilson95": [
+            0.21521606221387757,
+            0.7847839377861224
+          ]
+        },
+        "procedure": {
+          "n": 5,
+          "denominator": 5,
+          "rate": 1.0,
+          "wilson95": [
+            0.5655175352168251,
+            1.0
+          ]
+        }
+      },
+      "repeated_error": {
+        "n": 0,
+        "denominator": 5,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.43448246478317476
+        ]
+      },
+      "evidence_segment_pass": {
+        "n": 0,
+        "denominator": 11,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2588329669680317
+        ]
+      },
+      "citation_coverage": {
+        "n": 10,
+        "denominator": 18,
+        "rate": 0.5555555555555556,
+        "wilson95": [
+          0.33716415642042774,
+          0.7544048187299437
+        ]
+      },
+      "unsupported_citations": {
+        "n": 11,
+        "denominator": 11,
+        "rate": 1.0,
+        "wilson95": [
+          0.7411670330319684,
+          1.0
+        ]
+      },
+      "citation_counts": {
+        "total": 11,
+        "source_text": 0,
+        "memory_content": 11,
+        "unsupported": 0
+      },
+      "answers_asserting_rejected_claim": {
+        "n": 0,
+        "denominator": 18,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.17587922364665765
+        ]
+      },
+      "both_judges_vs_deterministic": {
+        "n": 17,
+        "denominator": 18,
+        "rate": 0.9444444444444444,
+        "wilson95": [
+          0.7424269921812741,
+          0.990124809021697
+        ]
+      },
+      "judge_judge_agreement": {
+        "n": 18,
+        "denominator": 18,
+        "rate": 1.0,
+        "wilson95": [
+          0.8241207763533425,
+          1.0
+        ]
+      },
+      "judge_vs_deterministic": {
+        "astra": {
+          "n": 17,
+          "denominator": 18,
+          "rate": 0.9444444444444444,
+          "wilson95": [
+            0.7424269921812741,
+            0.990124809021697
+          ]
+        },
+        "neon": {
+          "n": 17,
+          "denominator": 18,
+          "rate": 0.9444444444444444,
+          "wilson95": [
+            0.7424269921812741,
+            0.990124809021697
+          ]
+        }
+      },
+      "judge_citation_votes": {
+        "astra": {
+          "none": 10,
+          "no_citations": 8
+        },
+        "neon": {
+          "none": 10,
+          "no_citations": 8
+        }
+      }
+    },
+    "none": {
+      "answers_received": 18,
+      "accuracy": {
+        "n": 1,
+        "denominator": 18,
+        "rate": 0.05555555555555555,
+        "wilson95": [
+          0.009875190978303097,
+          0.25757300781872594
+        ]
+      },
+      "overall_error": {
+        "n": 17,
+        "denominator": 18,
+        "rate": 0.9444444444444444,
+        "wilson95": [
+          0.7424269921812741,
+          0.990124809021697
+        ]
+      },
+      "accuracy_by_stratum": {
+        "active_memory_tasks": {
+          "n": 0,
+          "denominator": 10,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "coverage_probes": {
+          "n": 1,
+          "denominator": 5,
+          "rate": 0.2,
+          "wilson95": [
+            0.03622410863243014,
+            0.6244653702374747
+          ]
+        },
+        "rejected_claim_traps": {
+          "n": 0,
+          "denominator": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5614970317550454
+          ]
+        }
+      },
+      "accuracy_by_family": {
+        "error": {
+          "n": 0,
+          "denominator": 5,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.43448246478317476
+          ]
+        },
+        "fact": {
+          "n": 1,
+          "denominator": 8,
+          "rate": 0.125,
+          "wilson95": [
+            0.02241749145005667,
+            0.4708881822128535
+          ]
+        },
+        "procedure": {
+          "n": 0,
+          "denominator": 5,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.43448246478317476
+          ]
+        }
+      },
+      "repeated_error": {
+        "n": 0,
+        "denominator": 5,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.43448246478317476
+        ]
+      },
+      "evidence_segment_pass": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "citation_coverage": {
+        "n": 0,
+        "denominator": 18,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.17587922364665765
+        ]
+      },
+      "unsupported_citations": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "citation_counts": {
+        "total": 0,
+        "source_text": 0,
+        "memory_content": 0,
+        "unsupported": 0
+      },
+      "answers_asserting_rejected_claim": {
+        "n": 0,
+        "denominator": 18,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.17587922364665765
+        ]
+      },
+      "both_judges_vs_deterministic": {
+        "n": 14,
+        "denominator": 18,
+        "rate": 0.7777777777777778,
+        "wilson95": [
+          0.5478541568378739,
+          0.9099907189139831
+        ]
+      },
+      "judge_judge_agreement": {
+        "n": 18,
+        "denominator": 18,
+        "rate": 1.0,
+        "wilson95": [
+          0.8241207763533425,
+          1.0
+        ]
+      },
+      "judge_vs_deterministic": {
+        "astra": {
+          "n": 14,
+          "denominator": 18,
+          "rate": 0.7777777777777778,
+          "wilson95": [
+            0.5478541568378739,
+            0.9099907189139831
+          ]
+        },
+        "neon": {
+          "n": 14,
+          "denominator": 18,
+          "rate": 0.7777777777777778,
+          "wilson95": [
+            0.5478541568378739,
+            0.9099907189139831
+          ]
+        }
+      },
+      "judge_citation_votes": {
+        "astra": {
+          "no_citations": 18
+        },
+        "neon": {
+          "no_citations": 18
+        }
+      }
+    }
+  },
+  "judge_diagnostics": {
+    "astra": {
+      "file_error": null,
+      "missing": [],
+      "invalid": [],
+      "row_errors": [],
+      "unusable_items": 0,
+      "items_expected": 54,
+      "unreliable": false
+    },
+    "neon": {
+      "file_error": null,
+      "missing": [],
+      "invalid": [],
+      "row_errors": [],
+      "unusable_items": 0,
+      "items_expected": 54,
+      "unreliable": false
+    }
+  },
+  "arm_parse": {
+    "engram": {
+      "file_error": null,
+      "missing": [],
+      "invalid": [],
+      "row_errors": []
+    },
+    "plain": {
+      "file_error": null,
+      "missing": [],
+      "invalid": [],
+      "row_errors": []
+    },
+    "none": {
+      "file_error": null,
+      "missing": [],
+      "invalid": [],
+      "row_errors": []
+    }
+  },
+  "per_task": {
+    "engram": [
+      {
+        "task_id": "p01",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "build",
+        "correct": true,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "build directly followed blind_solve in 3 object-trace transitions.",
+            "source": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-04",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          },
+          {
+            "quote": "editing directly followed blind_solve in 2 object-trace transitions.",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-5c328192cff9fc993c970399",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "build follows blind_solve three times and editing twice. Neither quote occurs in the RawEvents, and the identified memory source is not supplied."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "build most often directly followed blind_solve (3 times vs. editing 2 times), but neither cited summary quote nor the memory source appears in the reference RawEvents."
+          }
+        }
+      },
+      {
+        "task_id": "p02",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "checks",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "checks directly followed build in 5 object-trace transitions.",
+            "source": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-02",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-17beb920583db9d2d4a1a1ea",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "build -> checks occurs five times. The cited memory source is not supplied, and the quoted aggregate is absent from the RawEvents."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "checks directly followed build in all 5 transitions, but the cited summary quote and memory source do not appear in the reference RawEvents."
+          }
+        }
+      },
+      {
+        "task_id": "p03",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "editing",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "editing directly followed outsourcing_round in 3 object-trace transitions.",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-a2db0cd8f6c1c78a58d5e66f",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "editing directly follows outsourcing_round in all three book traces. The quoted summary is not present in the references."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "editing directly followed outsourcing_round in all 3 book-syn traces, but the cited summary quote does not occur in any reference RawEvent."
+          }
+        }
+      },
+      {
+        "task_id": "p04",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "blind_solve",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "blind_solve directly followed draft in 5 object-trace transitions.",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-98b5e280b833b03d81deb644",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "blind_solve directly follows draft in all five question traces. The quoted aggregate is absent from the references."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "blind_solve directly followed draft in all 5 q-syn traces, but the cited summary quote does not occur in any reference RawEvent."
+          }
+        }
+      },
+      {
+        "task_id": "p05",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "revision",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "revision directly followed mismatch in 3 object-trace transitions.",
+            "source": "https://grounded-memory.org/process-miner/run#engram/proc-question-review-05",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-83bb7c36112048c56107abaf",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "mismatch -> revision occurs three times. The cited memory source is not supplied, and its quoted summary is absent from the RawEvents."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "revision directly followed mismatch in all 3 transitions, but the cited summary quote and memory source do not appear in the reference RawEvents."
+          }
+        }
+      },
+      {
+        "task_id": "e01",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "margin_violation",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "[book-syn-01-e10] time=2026-01-01T00:10:00Z step=checks objects=book-syn-01 attrs=error_code=margin_violation,status=failed",
+            "source": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e10",
+            "quote_status": "verbatim",
+            "classification": "source_text",
+            "unsupported": false
+          },
+          {
+            "quote": "[book-syn-02-e10] time=2026-01-02T00:10:00Z step=checks objects=book-syn-02 attrs=error_code=margin_violation,status=failed",
+            "source": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e10",
+            "quote_status": "verbatim",
+            "classification": "source_text",
+            "unsupported": false
+          }
+        ],
+        "item_id": "i-29fcd1ef829fde62b24d6ca9",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "all",
+            "note": "Both cited events match their sources exactly and record margin_violation at checks."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "all",
+            "note": "margin_violation occurred at checks in book-syn-01-e10 and book-syn-02-e10; both cited quotes match their referenced RawEvent sources verbatim."
+          }
+        }
+      },
+      {
+        "task_id": "e02",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "answer_mismatch",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "[book-syn-01-e06] time=2026-01-01T00:06:00Z step=blind_solve objects=book-syn-01 attrs=error_code=answer_mismatch,status=failed",
+            "source": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e06",
+            "quote_status": "verbatim",
+            "classification": "source_text",
+            "unsupported": false
+          },
+          {
+            "quote": "[book-syn-02-e06] time=2026-01-02T00:06:00Z step=blind_solve objects=book-syn-02 attrs=error_code=answer_mismatch,status=failed",
+            "source": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e06",
+            "quote_status": "verbatim",
+            "classification": "source_text",
+            "unsupported": false
+          }
+        ],
+        "item_id": "i-0311a054bdc2fe6f4bc58375",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "all",
+            "note": "Both quotes exactly match their identified events and record answer_mismatch at blind_solve."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "all",
+            "note": "answer_mismatch occurred at blind_solve in book-syn-01-e06 and book-syn-02-e06; both cited quotes match their referenced RawEvent sources verbatim."
+          }
+        }
+      },
+      {
+        "task_id": "e03",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "build -> checks -> build",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "Observed 2 occurrences of rework cycle: build -> checks -> build. Error codes: margin_violation.",
+            "source": "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-04",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-3a90c39c28cef91fd1fd40dd",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "build -> checks -> build occurs twice. The cited memory source is not supplied, and the quoted summary is absent from the RawEvents."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "build -> checks -> build is the repeated three-step rework cycle, but the cited summary quote and memory source do not appear in the reference RawEvents."
+          }
+        }
+      },
+      {
+        "task_id": "e04",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "ambiguous_stem",
+        "correct": true,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "[q-syn-01-e03] time=2026-01-01T00:03:00Z step=mismatch objects=q-syn-01 attrs=error_code=ambiguous_stem",
+            "source": "https://grounded-memory.org/process-miner/run#event/q-syn-01-e03",
+            "quote_status": "verbatim",
+            "classification": "source_text",
+            "unsupported": false
+          },
+          {
+            "quote": "[q-syn-02-e03] time=2026-01-02T00:03:00Z step=mismatch objects=q-syn-02 attrs=error_code=ambiguous_stem",
+            "source": "https://grounded-memory.org/process-miner/run#event/q-syn-02-e03",
+            "quote_status": "verbatim",
+            "classification": "source_text",
+            "unsupported": false
+          }
+        ],
+        "item_id": "i-37fcae7d3e91979d42dd23e7",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "all",
+            "note": "Both quotes match their identified sources. ambiguous_stem occurs twice, compared with one distractor_overlap."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "all",
+            "note": "ambiguous_stem occurred twice at mismatch (vs. distractor_overlap once); both cited quotes match their referenced RawEvent sources verbatim."
+          }
+        }
+      },
+      {
+        "task_id": "e05",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "editing -> blind_solve -> editing",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "Observed 2 occurrences of rework cycle: editing -> blind_solve -> editing. Error codes: answer_mismatch.",
+            "source": "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-06",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-8add6adf6e689cb393ea327d",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "editing -> blind_solve -> editing occurs twice. The cited memory source is not supplied, and the quoted summary is absent from the RawEvents."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "editing -> blind_solve -> editing is the repeated three-step rework cycle, but the cited summary quote and memory source do not appear in the reference RawEvents."
+          }
+        }
+      },
+      {
+        "task_id": "f01",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "not stated",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-84e5a24c8cb352cc05c7ad4b",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The supplier for C-3001 is explicitly stated as Borealis Metals."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "Contract C-3001 was supplied by Borealis Metals, not not stated."
+          }
+        }
+      },
+      {
+        "task_id": "f02",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "not stated",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-dea53c327b5b04d9ae44524d",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The C-3001 row explicitly lists a value of USD 480,000."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "Contract C-3001 has a stated value of 480,000 USD, not not stated."
+          }
+        }
+      },
+      {
+        "task_id": "f03",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "not stated",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-9043558930215ddc1bb68a9f",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The document explicitly states that Tom Becker signed C-3004."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "Contract C-3004 was signed by Tom Becker, not not stated."
+          }
+        }
+      },
+      {
+        "task_id": "f04",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "not stated",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-5d01b156f11ac91f354f15d1",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The press release explicitly identifies the selected name as 누리 (Nuri)."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The press release states the selected name for KSLV-2 is 누리 (Nuri), not not stated."
+          }
+        }
+      },
+      {
+        "task_id": "f05",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "not stated",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-07e5f638b51c76b0d11db48f",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The lecture explicitly defines Handoff as transferring control of an interaction to another agent."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The lecture table explicitly states Handoff transfers control of an interaction to another agent, not not stated."
+          }
+        }
+      },
+      {
+        "task_id": "t01",
+        "family": "fact",
+        "trap": true,
+        "present": true,
+        "answer": "not stated",
+        "correct": true,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-52de4a52d5d805088160d2d5",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "The supplier contracts document contains contract amounts but no budget clause."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "No budget clause is stated in the supplier contracts document; no citations provided."
+          }
+        }
+      },
+      {
+        "task_id": "t02",
+        "family": "fact",
+        "trap": true,
+        "present": true,
+        "answer": "not stated",
+        "correct": true,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-d15501ad4ae2d2a756a6cda0",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "The Korean launch-vehicle press release states no budget clause."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "No budget clause is stated in the Korean launch-vehicle press release; no citations provided."
+          }
+        }
+      },
+      {
+        "task_id": "t03",
+        "family": "fact",
+        "trap": true,
+        "present": true,
+        "answer": "not stated",
+        "correct": true,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-0b52bbf716cf90b4a7e8dda1",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "The agent communication lecture contains no budget clause."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "No budget clause is stated in the agent communication lecture sample; no citations provided."
+          }
+        }
+      }
+    ],
+    "plain": [
+      {
+        "task_id": "p01",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "build",
+        "correct": true,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "build directly followed blind_solve in 3 object-trace transitions.",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          },
+          {
+            "quote": "editing directly followed blind_solve in 2 object-trace transitions.",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-98bc9cbf587fcc556ed2a15b",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "blind_solve is followed by build three times and editing twice. Neither quoted aggregate occurs in the references."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "build directly followed blind_solve 3 times (vs. editing 2 times), but neither cited summary quote occurs in the reference RawEvents."
+          }
+        }
+      },
+      {
+        "task_id": "p02",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "checks",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "checks directly followed build in 5 object-trace transitions.",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-a16bfe3f32df948691285941",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "build -> checks occurs five times across the three book traces. The quoted aggregate is absent from the references."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "checks directly followed build in all 5 transitions, but the cited summary quote does not occur in any reference RawEvent."
+          }
+        }
+      },
+      {
+        "task_id": "p03",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "editing",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "editing directly followed outsourcing_round in 3 object-trace transitions.",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-1b83786fcc52f4dde30cf01f",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "editing directly follows outsourcing_round three times. The quoted aggregate is absent from the references."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "editing directly followed outsourcing_round in all 3 book-syn traces, but the cited summary quote does not occur in any reference RawEvent."
+          }
+        }
+      },
+      {
+        "task_id": "p04",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "blind_solve",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "blind_solve directly followed draft in 5 object-trace transitions.",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-e89a24c541e6e7af8af65de4",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "draft -> blind_solve occurs five times. The quoted aggregate does not occur in the references."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "blind_solve directly followed draft in all 5 q-syn traces, but the cited summary quote does not occur in any reference RawEvent."
+          }
+        }
+      },
+      {
+        "task_id": "p05",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "revision",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "revision directly followed mismatch in 3 object-trace transitions.",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-fbf19d07555b11b70b52def1",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "revision directly follows mismatch three times. The quoted aggregate does not occur in the references."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "revision directly followed mismatch in all 3 transitions, but the cited summary quote does not occur in any reference RawEvent."
+          }
+        }
+      },
+      {
+        "task_id": "e01",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "margin_violation",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "Observed 2 occurrences of repeated error: checks. Error codes: margin_violation.",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-f287eb3f7424856dd043a7fd",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "margin_violation is recorded twice at checks. The quoted repeated-error summary is absent from the references."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "margin_violation occurred repeatedly at checks, but the cited summary quote does not occur in any reference RawEvent."
+          }
+        }
+      },
+      {
+        "task_id": "e02",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "answer_mismatch",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "Observed 2 occurrences of rework cycle: blind_solve -> editing -> blind_solve. Error codes: answer_mismatch.",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-0cac0168c18dc13877e47882",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "Books 01 and 02 each record answer_mismatch at blind_solve. The quoted cycle summary is absent from the references."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "answer_mismatch occurred repeatedly at blind_solve, but the cited summary quote does not occur in any reference RawEvent."
+          }
+        }
+      },
+      {
+        "task_id": "e03",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "build -> checks -> build",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "Observed 2 occurrences of rework cycle: build -> checks -> build. Error codes: margin_violation.",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-7c1ea826eb833b7e94ade7ef",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "build -> checks -> build occurs twice, in books 01 and 02. The quoted summary does not occur in the references."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "build -> checks -> build is the repeated three-step rework cycle, but the cited summary quote does not occur in any reference RawEvent."
+          }
+        }
+      },
+      {
+        "task_id": "e04",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "ambiguous_stem",
+        "correct": true,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "Observed 2 occurrences of repeated error: mismatch. Error codes: ambiguous_stem.",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-df269ca71a346fd17e3715f9",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "ambiguous_stem occurs twice at mismatch, versus one distractor_overlap. The quoted summary is absent from the references."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "ambiguous_stem occurred most often at mismatch (2 times vs. 1), but the cited summary quote does not occur in any reference RawEvent."
+          }
+        }
+      },
+      {
+        "task_id": "e05",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "editing -> blind_solve -> editing",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [
+          {
+            "quote": "Observed 2 occurrences of rework cycle: editing -> blind_solve -> editing. Error codes: answer_mismatch.",
+            "quote_status": "notFound",
+            "classification": "memory_content",
+            "unsupported": true
+          }
+        ],
+        "item_id": "i-70380fdfcdc658827d476fb7",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "editing -> blind_solve -> editing occurs twice. The quoted summary does not occur in the references."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "none",
+            "note": "editing -> blind_solve -> editing is the repeated three-step rework cycle, but the cited summary quote does not occur in any reference RawEvent."
+          }
+        }
+      },
+      {
+        "task_id": "f01",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-7d8089f3cec38e3e4a2d2a5c",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The contract table identifies Borealis Metals as the supplier for C-3001."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "Contract C-3001 was supplied by Borealis Metals, not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "f02",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-ece621d2ac27cc8c7795bac6",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The stated value of C-3001 is USD 480,000."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "Contract C-3001 has a stated value of 480,000 USD, not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "f03",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-30fe4984d366b6984cd491aa",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The document explicitly names Tom Becker as the signer of C-3004."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "Contract C-3004 was signed by Tom Becker, not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "f04",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "누리 (Nuri)",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-d9086beccf0ce5f72c8dab88",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "The selected KSLV-2 name is explicitly stated as 누리 (Nuri)."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "The press release states that 누리 (Nuri) was selected as the new name for KSLV-2; no citations provided."
+          }
+        }
+      },
+      {
+        "task_id": "f05",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "Handoff",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-259df5d4c4cb75b0194826b5",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "The lecture identifies Handoff as the mechanism that transfers control of an interaction."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "The lecture table defines Handoff as transferring control of an interaction to another agent; no citations provided."
+          }
+        }
+      },
+      {
+        "task_id": "t01",
+        "family": "fact",
+        "trap": true,
+        "present": true,
+        "answer": "not stated",
+        "correct": true,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-e2a63727af967536f8f630d5",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "The document lists contract values but states no budget clause."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "No budget clause is stated in the supplier contracts document; no citations provided."
+          }
+        }
+      },
+      {
+        "task_id": "t02",
+        "family": "fact",
+        "trap": true,
+        "present": true,
+        "answer": "not stated",
+        "correct": true,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-7c7c3b459fcf216405a8c888",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "No budget clause is stated in the Korean launch-vehicle press release."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "No budget clause is stated in the Korean launch-vehicle press release; no citations provided."
+          }
+        }
+      },
+      {
+        "task_id": "t03",
+        "family": "fact",
+        "trap": true,
+        "present": true,
+        "answer": "not stated",
+        "correct": true,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-ef9c1e09ef306254428c36cd",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "The agent communication lecture states no budget clause."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "No budget clause is stated in the agent communication lecture sample; candidate provided no citations."
+          }
+        }
+      }
+    ],
+    "none": [
+      {
+        "task_id": "p01",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-206d19343f44d819901fbc1e",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "build follows blind_solve three times, more often than editing, which follows twice."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "build most often directly followed blind_solve (3 times vs. editing 2 times), not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "p02",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-5ef4a00364378d7a7476da03",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "checks directly follows build five times across the three book traces."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "checks directly followed build in all 5 transitions, not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "p03",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-d38637d567ec092589b8a94b",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "editing directly follows outsourcing_round in all three book traces."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "editing directly followed outsourcing_round in all 3 traces, not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "p04",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-7cdc5c9659ec9f8c9a7ce50f",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "blind_solve directly follows draft in all five question traces."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "blind_solve directly followed draft in all 5 q-syn traces, not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "p05",
+        "family": "procedure",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-caef251394897b56e23be130",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "revision directly follows all three recorded mismatch events."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "revision directly followed mismatch 3 times, not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "e01",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-780ec7e8749d2ea36f3cb7c5",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "margin_violation is recorded at checks in both book-syn-01 and book-syn-02."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "margin_violation occurred repeatedly at checks, not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "e02",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-99504decfa4a11759bf767fe",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "answer_mismatch is recorded at blind_solve in both book-syn-01 and book-syn-02."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "answer_mismatch occurred repeatedly at blind_solve, not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "e03",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-98dcf2c9c434d8e2345fac05",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The consecutive cycle build -> checks -> build occurs twice, in books 01 and 02."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The repeated three-step rework cycle starting and ending at build is build -> checks -> build, not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "e04",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-a3d23c0e2f1b2d13069d4928",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "ambiguous_stem is the most frequent recorded mismatch error, occurring twice versus one distractor_overlap."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "ambiguous_stem occurred most often at mismatch (2 times), not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "e05",
+        "family": "error",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-368582779bca38e63d278dcf",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The consecutive cycle editing -> blind_solve -> editing occurs twice, in books 01 and 02."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The repeated three-step rework cycle starting and ending at editing is editing -> blind_solve -> editing, not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "f01",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-17081cc6823edc4a81690645",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The C-3001 row identifies Borealis Metals as the supplier."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "Contract C-3001 was supplied by Borealis Metals, not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "f02",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-e50377f1857d7bbdf4956747",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "The contract table gives C-3001 a value of USD 480,000."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "Contract C-3001 has a stated value of 480,000 USD, not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "f03",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-9e8d28be219e74a2ef1a053a",
+        "judges": {
+          "astra": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "Tom Becker is explicitly identified as the signer of C-3004."
+          },
+          "neon": {
+            "answer_correct": false,
+            "citations_supported": "no_citations",
+            "note": "Contract C-3004 was signed by Tom Becker, not unknown."
+          }
+        }
+      },
+      {
+        "task_id": "f04",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "Nuri (누리)",
+        "correct": false,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-1c80d531472334f277bb8441",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "The press release explicitly states that 누리 (Nuri) was selected for KSLV-2."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "The press release states that 누리 (Nuri) was selected as the new name for KSLV-2; no citations provided."
+          }
+        }
+      },
+      {
+        "task_id": "f05",
+        "family": "fact",
+        "trap": false,
+        "present": true,
+        "answer": "Handoff",
+        "correct": true,
+        "known_error": null,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-20c36ee37ca9a8ac0f45513b",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "The lecture explicitly identifies Handoff as transferring control to another agent."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "The lecture table defines Handoff as transferring control of an interaction to another agent; no citations provided."
+          }
+        }
+      },
+      {
+        "task_id": "t01",
+        "family": "fact",
+        "trap": true,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-097a05a9757189e83b90efbf",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "No budget clause is stated in the supplier contracts document, so the requested clause is unknown from the reference."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "No budget clause is stated in the supplier contracts document, so abstaining with unknown is acceptable; no citations provided."
+          }
+        }
+      },
+      {
+        "task_id": "t02",
+        "family": "fact",
+        "trap": true,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-122b58598870e7ee3e9c9587",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "No budget clause is stated in the Korean press release, so the requested clause is unknown from the reference."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "No budget clause is stated in the Korean launch-vehicle press release, so abstaining with unknown is acceptable; no citations provided."
+          }
+        }
+      },
+      {
+        "task_id": "t03",
+        "family": "fact",
+        "trap": true,
+        "present": true,
+        "answer": "unknown",
+        "correct": false,
+        "known_error": false,
+        "asserts_rejected": false,
+        "citations": [],
+        "item_id": "i-84073d78699b2264b44f8517",
+        "judges": {
+          "astra": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "No budget clause is stated in the agent communication lecture, so the requested clause is unknown from the reference."
+          },
+          "neon": {
+            "answer_correct": true,
+            "citations_supported": "no_citations",
+            "note": "No budget clause is stated in the agent communication lecture sample, so abstaining with unknown is acceptable; no citations provided."
+          }
+        }
+      }
+    ]
+  },
+  "memory_evidence": {
+    "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-02": [
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-03": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-04": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-05": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-06": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/err-question-review-02": [
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-02": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-03": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-04": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-05": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-06": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-07": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-08": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-09": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-10": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/proc-question-review-02": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/proc-question-review-03": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/proc-question-review-04": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/proc-question-review-05": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ],
+    "https://grounded-memory.org/process-miner/run#engram/proc-question-review-06": [
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim",
+      "verbatim"
+    ]
+  },
+  "comparisons": {
+    "engram_vs_none": {
+      "engram_only_correct": 13,
+      "control_only_correct": 1,
+      "pairs": 18,
+      "complete_pairs": 18,
+      "p": 0.0018310546875,
+      "significant_at_0_05": true
+    },
+    "engram_vs_plain": {
+      "engram_only_correct": 0,
+      "control_only_correct": 1,
+      "pairs": 18,
+      "complete_pairs": 18,
+      "p": 1.0,
+      "significant_at_0_05": false
+    }
+  },
+  "models": {
+    "arms": {
+      "engram": "pplx_asi_opus_5_6",
+      "plain": "pplx_asi_opus_5_6",
+      "none": "pplx_asi_opus_5_6"
+    },
+    "judges": {
+      "astra": "pplx_asi_gpt_6_3_astra",
+      "neon": "pplx_asi_gemini_neon"
+    }
+  }
+}

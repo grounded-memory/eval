@@ -1,0 +1,23 @@
+{
+  "seed": 20270101,
+  "arm_parse": {
+    "engram": {
+      "file_error": null,
+      "missing": [],
+      "invalid": [],
+      "row_errors": []
+    },
+    "plain": {
+      "file_error": null,
+      "missing": [],
+      "invalid": [],
+      "row_errors": []
+    },
+    "none": {
+      "file_error": null,
+      "missing": [],
+      "invalid": [],
+      "row_errors": []
+    }
+  }
+}

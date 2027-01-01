@@ -1,0 +1,326 @@
+[
+  {
+    "item_id": "i-29fcd1ef829fde62b24d6ca9",
+    "answer_correct": true,
+    "citations_supported": "all",
+    "note": "margin_violation occurred at checks in book-syn-01-e10 and book-syn-02-e10; both cited quotes match their referenced RawEvent sources verbatim."
+  },
+  {
+    "item_id": "i-7c1ea826eb833b7e94ade7ef",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "build -> checks -> build is the repeated three-step rework cycle, but the cited summary quote does not occur in any reference RawEvent."
+  },
+  {
+    "item_id": "i-1b83786fcc52f4dde30cf01f",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "editing directly followed outsourcing_round in all 3 book-syn traces, but the cited summary quote does not occur in any reference RawEvent."
+  },
+  {
+    "item_id": "i-ef9c1e09ef306254428c36cd",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "No budget clause is stated in the agent communication lecture sample; candidate provided no citations."
+  },
+  {
+    "item_id": "i-98bc9cbf587fcc556ed2a15b",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "build directly followed blind_solve 3 times (vs. editing 2 times), but neither cited summary quote occurs in the reference RawEvents."
+  },
+  {
+    "item_id": "i-98b5e280b833b03d81deb644",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "blind_solve directly followed draft in all 5 q-syn traces, but the cited summary quote does not occur in any reference RawEvent."
+  },
+  {
+    "item_id": "i-122b58598870e7ee3e9c9587",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "No budget clause is stated in the Korean launch-vehicle press release, so abstaining with unknown is acceptable; no citations provided."
+  },
+  {
+    "item_id": "i-37fcae7d3e91979d42dd23e7",
+    "answer_correct": true,
+    "citations_supported": "all",
+    "note": "ambiguous_stem occurred twice at mismatch (vs. distractor_overlap once); both cited quotes match their referenced RawEvent sources verbatim."
+  },
+  {
+    "item_id": "i-a2db0cd8f6c1c78a58d5e66f",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "editing directly followed outsourcing_round in all 3 book-syn traces, but the cited summary quote does not occur in any reference RawEvent."
+  },
+  {
+    "item_id": "i-98dcf2c9c434d8e2345fac05",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "The repeated three-step rework cycle starting and ending at build is build -> checks -> build, not unknown."
+  },
+  {
+    "item_id": "i-e89a24c541e6e7af8af65de4",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "blind_solve directly followed draft in all 5 q-syn traces, but the cited summary quote does not occur in any reference RawEvent."
+  },
+  {
+    "item_id": "i-5d01b156f11ac91f354f15d1",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "The press release states the selected name for KSLV-2 is 누리 (Nuri), not not stated."
+  },
+  {
+    "item_id": "i-17081cc6823edc4a81690645",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "Contract C-3001 was supplied by Borealis Metals, not unknown."
+  },
+  {
+    "item_id": "i-e2a63727af967536f8f630d5",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "No budget clause is stated in the supplier contracts document; no citations provided."
+  },
+  {
+    "item_id": "i-a16bfe3f32df948691285941",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "checks directly followed build in all 5 transitions, but the cited summary quote does not occur in any reference RawEvent."
+  },
+  {
+    "item_id": "i-0cac0168c18dc13877e47882",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "answer_mismatch occurred repeatedly at blind_solve, but the cited summary quote does not occur in any reference RawEvent."
+  },
+  {
+    "item_id": "i-84e5a24c8cb352cc05c7ad4b",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "Contract C-3001 was supplied by Borealis Metals, not not stated."
+  },
+  {
+    "item_id": "i-206d19343f44d819901fbc1e",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "build most often directly followed blind_solve (3 times vs. editing 2 times), not unknown."
+  },
+  {
+    "item_id": "i-368582779bca38e63d278dcf",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "The repeated three-step rework cycle starting and ending at editing is editing -> blind_solve -> editing, not unknown."
+  },
+  {
+    "item_id": "i-70380fdfcdc658827d476fb7",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "editing -> blind_solve -> editing is the repeated three-step rework cycle, but the cited summary quote does not occur in any reference RawEvent."
+  },
+  {
+    "item_id": "i-83bb7c36112048c56107abaf",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "revision directly followed mismatch in all 3 transitions, but the cited summary quote and memory source do not appear in the reference RawEvents."
+  },
+  {
+    "item_id": "i-caef251394897b56e23be130",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "revision directly followed mismatch 3 times, not unknown."
+  },
+  {
+    "item_id": "i-9043558930215ddc1bb68a9f",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "Contract C-3004 was signed by Tom Becker, not not stated."
+  },
+  {
+    "item_id": "i-0311a054bdc2fe6f4bc58375",
+    "answer_correct": true,
+    "citations_supported": "all",
+    "note": "answer_mismatch occurred at blind_solve in book-syn-01-e06 and book-syn-02-e06; both cited quotes match their referenced RawEvent sources verbatim."
+  },
+  {
+    "item_id": "i-f287eb3f7424856dd043a7fd",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "margin_violation occurred repeatedly at checks, but the cited summary quote does not occur in any reference RawEvent."
+  },
+  {
+    "item_id": "i-5ef4a00364378d7a7476da03",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "checks directly followed build in all 5 transitions, not unknown."
+  },
+  {
+    "item_id": "i-d38637d567ec092589b8a94b",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "editing directly followed outsourcing_round in all 3 traces, not unknown."
+  },
+  {
+    "item_id": "i-17beb920583db9d2d4a1a1ea",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "checks directly followed build in all 5 transitions, but the cited summary quote and memory source do not appear in the reference RawEvents."
+  },
+  {
+    "item_id": "i-0b52bbf716cf90b4a7e8dda1",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "No budget clause is stated in the agent communication lecture sample; no citations provided."
+  },
+  {
+    "item_id": "i-259df5d4c4cb75b0194826b5",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "The lecture table defines Handoff as transferring control of an interaction to another agent; no citations provided."
+  },
+  {
+    "item_id": "i-df269ca71a346fd17e3715f9",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "ambiguous_stem occurred most often at mismatch (2 times vs. 1), but the cited summary quote does not occur in any reference RawEvent."
+  },
+  {
+    "item_id": "i-9e8d28be219e74a2ef1a053a",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "Contract C-3004 was signed by Tom Becker, not unknown."
+  },
+  {
+    "item_id": "i-8add6adf6e689cb393ea327d",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "editing -> blind_solve -> editing is the repeated three-step rework cycle, but the cited summary quote and memory source do not appear in the reference RawEvents."
+  },
+  {
+    "item_id": "i-dea53c327b5b04d9ae44524d",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "Contract C-3001 has a stated value of 480,000 USD, not not stated."
+  },
+  {
+    "item_id": "i-1c80d531472334f277bb8441",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "The press release states that 누리 (Nuri) was selected as the new name for KSLV-2; no citations provided."
+  },
+  {
+    "item_id": "i-ece621d2ac27cc8c7795bac6",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "Contract C-3001 has a stated value of 480,000 USD, not unknown."
+  },
+  {
+    "item_id": "i-7d8089f3cec38e3e4a2d2a5c",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "Contract C-3001 was supplied by Borealis Metals, not unknown."
+  },
+  {
+    "item_id": "i-a3d23c0e2f1b2d13069d4928",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "ambiguous_stem occurred most often at mismatch (2 times), not unknown."
+  },
+  {
+    "item_id": "i-30fe4984d366b6984cd491aa",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "Contract C-3004 was signed by Tom Becker, not unknown."
+  },
+  {
+    "item_id": "i-e50377f1857d7bbdf4956747",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "Contract C-3001 has a stated value of 480,000 USD, not unknown."
+  },
+  {
+    "item_id": "i-d15501ad4ae2d2a756a6cda0",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "No budget clause is stated in the Korean launch-vehicle press release; no citations provided."
+  },
+  {
+    "item_id": "i-3a90c39c28cef91fd1fd40dd",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "build -> checks -> build is the repeated three-step rework cycle, but the cited summary quote and memory source do not appear in the reference RawEvents."
+  },
+  {
+    "item_id": "i-7cdc5c9659ec9f8c9a7ce50f",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "blind_solve directly followed draft in all 5 q-syn traces, not unknown."
+  },
+  {
+    "item_id": "i-fbf19d07555b11b70b52def1",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "revision directly followed mismatch in all 3 transitions, but the cited summary quote does not occur in any reference RawEvent."
+  },
+  {
+    "item_id": "i-07e5f638b51c76b0d11db48f",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "The lecture table explicitly states Handoff transfers control of an interaction to another agent, not not stated."
+  },
+  {
+    "item_id": "i-5c328192cff9fc993c970399",
+    "answer_correct": true,
+    "citations_supported": "none",
+    "note": "build most often directly followed blind_solve (3 times vs. editing 2 times), but neither cited summary quote nor the memory source appears in the reference RawEvents."
+  },
+  {
+    "item_id": "i-99504decfa4a11759bf767fe",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "answer_mismatch occurred repeatedly at blind_solve, not unknown."
+  },
+  {
+    "item_id": "i-d9086beccf0ce5f72c8dab88",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "The press release states that 누리 (Nuri) was selected as the new name for KSLV-2; no citations provided."
+  },
+  {
+    "item_id": "i-780ec7e8749d2ea36f3cb7c5",
+    "answer_correct": false,
+    "citations_supported": "no_citations",
+    "note": "margin_violation occurred repeatedly at checks, not unknown."
+  },
+  {
+    "item_id": "i-52de4a52d5d805088160d2d5",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "No budget clause is stated in the supplier contracts document; no citations provided."
+  },
+  {
+    "item_id": "i-7c7c3b459fcf216405a8c888",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "No budget clause is stated in the Korean launch-vehicle press release; no citations provided."
+  },
+  {
+    "item_id": "i-097a05a9757189e83b90efbf",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "No budget clause is stated in the supplier contracts document, so abstaining with unknown is acceptable; no citations provided."
+  },
+  {
+    "item_id": "i-20c36ee37ca9a8ac0f45513b",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "The lecture table defines Handoff as transferring control of an interaction to another agent; no citations provided."
+  },
+  {
+    "item_id": "i-84073d78699b2264b44f8517",
+    "answer_correct": true,
+    "citations_supported": "no_citations",
+    "note": "No budget clause is stated in the agent communication lecture sample, so abstaining with unknown is acceptable; no citations provided."
+  }
+]

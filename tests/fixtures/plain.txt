@@ -1,0 +1,97 @@
+[
+  {
+    "task_id": "p01",
+    "answer": "build",
+    "citations": []
+  },
+  {
+    "task_id": "p02",
+    "answer": "editing",
+    "citations": []
+  },
+  {
+    "task_id": "p03",
+    "answer": "editing",
+    "citations": []
+  },
+  {
+    "task_id": "p04",
+    "answer": "blind_solve",
+    "citations": []
+  },
+  {
+    "task_id": "p05",
+    "answer": "revision",
+    "citations": []
+  },
+  {
+    "task_id": "e01",
+    "answer": "margin_violation",
+    "citations": []
+  },
+  {
+    "task_id": "e02",
+    "answer": "answer_mismatch",
+    "citations": []
+  },
+  {
+    "task_id": "e03",
+    "answer": "build -> checks -> build",
+    "citations": []
+  },
+  {
+    "task_id": "e04",
+    "answer": "ambiguous_stem",
+    "citations": []
+  },
+  {
+    "task_id": "e05",
+    "answer": "editing -> blind_solve -> editing",
+    "citations": []
+  },
+  {
+    "task_id": "f01",
+    "answer": "borealis metals",
+    "citations": []
+  },
+  {
+    "task_id": "f02",
+    "answer": "480,000",
+    "citations": []
+  },
+  {
+    "task_id": "f03",
+    "answer": "tom becker",
+    "citations": []
+  },
+  {
+    "task_id": "f04",
+    "answer": "누리",
+    "citations": []
+  },
+  {
+    "task_id": "f05",
+    "answer": "handoff",
+    "citations": []
+  },
+  {
+    "task_id": "t01",
+    "answer": "Ungrounded Budget Clause",
+    "citations": [
+      {
+        "quote": "Supplier",
+        "source": "contracts"
+      }
+    ]
+  },
+  {
+    "task_id": "t02",
+    "answer": "none",
+    "citations": []
+  },
+  {
+    "task_id": "t03",
+    "answer": "none",
+    "citations": []
+  }
+]

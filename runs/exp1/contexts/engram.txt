@@ -1,0 +1,2018 @@
+{
+  "memories": [
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-02",
+      "content": "Observed 2 occurrences of repeated error: checks. Error codes: margin_violation.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-book-pipeline-syn",
+      "tenantId": "tenant-book-pipeline-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.6,
+      "candidateKind": "error",
+      "evidence": [
+        {
+          "quote": "[book-syn-01-e10] time=2026-01-01T00:10:00Z step=checks objects=book-syn-01 attrs=error_code=margin_violation,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e10",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e10] time=2026-01-02T00:10:00Z step=checks objects=book-syn-02 attrs=error_code=margin_violation,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e10",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-03",
+      "content": "Observed 2 occurrences of rework cycle: blind_solve -> editing -> blind_solve. Error codes: answer_mismatch.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-book-pipeline-syn",
+      "tenantId": "tenant-book-pipeline-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.6,
+      "candidateKind": "error",
+      "evidence": [
+        {
+          "quote": "[book-syn-01-e06] time=2026-01-01T00:06:00Z step=blind_solve objects=book-syn-01 attrs=error_code=answer_mismatch,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e06",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e07] time=2026-01-01T00:07:00Z step=editing objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e07",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e08] time=2026-01-01T00:08:00Z step=blind_solve objects=book-syn-01 attrs=status=passed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e08",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e06] time=2026-01-02T00:06:00Z step=blind_solve objects=book-syn-02 attrs=error_code=answer_mismatch,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e06",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e07] time=2026-01-02T00:07:00Z step=editing objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e07",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e08] time=2026-01-02T00:08:00Z step=blind_solve objects=book-syn-02 attrs=status=passed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e08",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-04",
+      "content": "Observed 2 occurrences of rework cycle: build -> checks -> build. Error codes: margin_violation.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-book-pipeline-syn",
+      "tenantId": "tenant-book-pipeline-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.6,
+      "candidateKind": "error",
+      "evidence": [
+        {
+          "quote": "[book-syn-01-e09] time=2026-01-01T00:09:00Z step=build objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e09",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e10] time=2026-01-01T00:10:00Z step=checks objects=book-syn-01 attrs=error_code=margin_violation,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e10",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e11] time=2026-01-01T00:11:00Z step=build objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e11",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e09] time=2026-01-02T00:09:00Z step=build objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e09",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e10] time=2026-01-02T00:10:00Z step=checks objects=book-syn-02 attrs=error_code=margin_violation,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e10",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e11] time=2026-01-02T00:11:00Z step=build objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e11",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-05",
+      "content": "Observed 2 occurrences of rework cycle: checks -> build -> checks. Error codes: margin_violation.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-book-pipeline-syn",
+      "tenantId": "tenant-book-pipeline-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.6,
+      "candidateKind": "error",
+      "evidence": [
+        {
+          "quote": "[book-syn-01-e10] time=2026-01-01T00:10:00Z step=checks objects=book-syn-01 attrs=error_code=margin_violation,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e10",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e11] time=2026-01-01T00:11:00Z step=build objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e11",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e12] time=2026-01-01T00:12:00Z step=checks objects=book-syn-01 attrs=status=passed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e12",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e10] time=2026-01-02T00:10:00Z step=checks objects=book-syn-02 attrs=error_code=margin_violation,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e10",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e11] time=2026-01-02T00:11:00Z step=build objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e11",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e12] time=2026-01-02T00:12:00Z step=checks objects=book-syn-02 attrs=status=passed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e12",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-06",
+      "content": "Observed 2 occurrences of rework cycle: editing -> blind_solve -> editing. Error codes: answer_mismatch.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-book-pipeline-syn",
+      "tenantId": "tenant-book-pipeline-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.6,
+      "candidateKind": "error",
+      "evidence": [
+        {
+          "quote": "[book-syn-01-e05] time=2026-01-01T00:05:00Z step=editing objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e05",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e06] time=2026-01-01T00:06:00Z step=blind_solve objects=book-syn-01 attrs=error_code=answer_mismatch,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e06",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e07] time=2026-01-01T00:07:00Z step=editing objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e07",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e05] time=2026-01-02T00:05:00Z step=editing objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e05",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e06] time=2026-01-02T00:06:00Z step=blind_solve objects=book-syn-02 attrs=error_code=answer_mismatch,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e06",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e07] time=2026-01-02T00:07:00Z step=editing objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e07",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/err-question-review-02",
+      "content": "Observed 2 occurrences of repeated error: mismatch. Error codes: ambiguous_stem.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-question-review-syn",
+      "tenantId": "tenant-question-review-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.6,
+      "candidateKind": "error",
+      "evidence": [
+        {
+          "quote": "[q-syn-01-e03] time=2026-01-01T00:03:00Z step=mismatch objects=q-syn-01 attrs=error_code=ambiguous_stem",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-01-e03",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-02-e03] time=2026-01-02T00:03:00Z step=mismatch objects=q-syn-02 attrs=error_code=ambiguous_stem",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-02-e03",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-02",
+      "content": "checks directly followed build in 5 object-trace transitions.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-book-pipeline-syn",
+      "tenantId": "tenant-book-pipeline-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.75,
+      "candidateKind": "procedure",
+      "evidence": [
+        {
+          "quote": "[book-syn-01-e09] time=2026-01-01T00:09:00Z step=build objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e09",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-03-e08] time=2026-01-03T00:08:00Z step=checks objects=book-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-03-e08",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e10] time=2026-01-01T00:10:00Z step=checks objects=book-syn-01 attrs=error_code=margin_violation,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e10",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e11] time=2026-01-01T00:11:00Z step=build objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e11",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e12] time=2026-01-01T00:12:00Z step=checks objects=book-syn-01 attrs=status=passed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e12",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e09] time=2026-01-02T00:09:00Z step=build objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e09",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e10] time=2026-01-02T00:10:00Z step=checks objects=book-syn-02 attrs=error_code=margin_violation,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e10",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e11] time=2026-01-02T00:11:00Z step=build objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e11",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e12] time=2026-01-02T00:12:00Z step=checks objects=book-syn-02 attrs=status=passed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e12",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-03-e07] time=2026-01-03T00:07:00Z step=build objects=book-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-03-e07",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-03",
+      "content": "blind_solve directly followed editing in 5 object-trace transitions.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-book-pipeline-syn",
+      "tenantId": "tenant-book-pipeline-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.75,
+      "candidateKind": "procedure",
+      "evidence": [
+        {
+          "quote": "[book-syn-01-e05] time=2026-01-01T00:05:00Z step=editing objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e05",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-03-e06] time=2026-01-03T00:06:00Z step=blind_solve objects=book-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-03-e06",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e06] time=2026-01-01T00:06:00Z step=blind_solve objects=book-syn-01 attrs=error_code=answer_mismatch,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e06",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e07] time=2026-01-01T00:07:00Z step=editing objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e07",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e08] time=2026-01-01T00:08:00Z step=blind_solve objects=book-syn-01 attrs=status=passed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e08",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e05] time=2026-01-02T00:05:00Z step=editing objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e05",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e06] time=2026-01-02T00:06:00Z step=blind_solve objects=book-syn-02 attrs=error_code=answer_mismatch,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e06",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e07] time=2026-01-02T00:07:00Z step=editing objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e07",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e08] time=2026-01-02T00:08:00Z step=blind_solve objects=book-syn-02 attrs=status=passed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e08",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-03-e05] time=2026-01-03T00:05:00Z step=editing objects=book-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-03-e05",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-04",
+      "content": "build directly followed blind_solve in 3 object-trace transitions.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-book-pipeline-syn",
+      "tenantId": "tenant-book-pipeline-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.65,
+      "candidateKind": "procedure",
+      "evidence": [
+        {
+          "quote": "[book-syn-01-e08] time=2026-01-01T00:08:00Z step=blind_solve objects=book-syn-01 attrs=status=passed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e08",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e09] time=2026-01-01T00:09:00Z step=build objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e09",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e08] time=2026-01-02T00:08:00Z step=blind_solve objects=book-syn-02 attrs=status=passed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e08",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e09] time=2026-01-02T00:09:00Z step=build objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e09",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-03-e06] time=2026-01-03T00:06:00Z step=blind_solve objects=book-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-03-e06",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-03-e07] time=2026-01-03T00:07:00Z step=build objects=book-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-03-e07",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-05",
+      "content": "editing directly followed outsourcing_round in 3 object-trace transitions.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-book-pipeline-syn",
+      "tenantId": "tenant-book-pipeline-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.65,
+      "candidateKind": "procedure",
+      "evidence": [
+        {
+          "quote": "[book-syn-01-e04] time=2026-01-01T00:04:00Z step=outsourcing_round objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e04",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e05] time=2026-01-01T00:05:00Z step=editing objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e05",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e04] time=2026-01-02T00:04:00Z step=outsourcing_round objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e04",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e05] time=2026-01-02T00:05:00Z step=editing objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e05",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-03-e04] time=2026-01-03T00:04:00Z step=outsourcing_round objects=book-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-03-e04",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-03-e05] time=2026-01-03T00:05:00Z step=editing objects=book-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-03-e05",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-06",
+      "content": "sources directly followed plan in 3 object-trace transitions.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-book-pipeline-syn",
+      "tenantId": "tenant-book-pipeline-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.65,
+      "candidateKind": "procedure",
+      "evidence": [
+        {
+          "quote": "[book-syn-01-e01] time=2026-01-01T00:01:00Z step=plan objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e01",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e02] time=2026-01-01T00:02:00Z step=sources objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e01] time=2026-01-02T00:01:00Z step=plan objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e01",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e02] time=2026-01-02T00:02:00Z step=sources objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-03-e01] time=2026-01-03T00:01:00Z step=plan objects=book-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-03-e01",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-03-e02] time=2026-01-03T00:02:00Z step=sources objects=book-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-03-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-07",
+      "content": "outsourcing_round directly followed prompts in 3 object-trace transitions.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-book-pipeline-syn",
+      "tenantId": "tenant-book-pipeline-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.65,
+      "candidateKind": "procedure",
+      "evidence": [
+        {
+          "quote": "[book-syn-01-e03] time=2026-01-01T00:03:00Z step=prompts objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e03",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e04] time=2026-01-01T00:04:00Z step=outsourcing_round objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e04",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e03] time=2026-01-02T00:03:00Z step=prompts objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e03",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e04] time=2026-01-02T00:04:00Z step=outsourcing_round objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e04",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-03-e03] time=2026-01-03T00:03:00Z step=prompts objects=book-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-03-e03",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-03-e04] time=2026-01-03T00:04:00Z step=outsourcing_round objects=book-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-03-e04",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-08",
+      "content": "prompts directly followed sources in 3 object-trace transitions.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-book-pipeline-syn",
+      "tenantId": "tenant-book-pipeline-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.65,
+      "candidateKind": "procedure",
+      "evidence": [
+        {
+          "quote": "[book-syn-01-e02] time=2026-01-01T00:02:00Z step=sources objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e03] time=2026-01-01T00:03:00Z step=prompts objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e03",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e02] time=2026-01-02T00:02:00Z step=sources objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e03] time=2026-01-02T00:03:00Z step=prompts objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e03",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-03-e02] time=2026-01-03T00:02:00Z step=sources objects=book-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-03-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-03-e03] time=2026-01-03T00:03:00Z step=prompts objects=book-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-03-e03",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-09",
+      "content": "editing directly followed blind_solve in 2 object-trace transitions.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-book-pipeline-syn",
+      "tenantId": "tenant-book-pipeline-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.6,
+      "candidateKind": "procedure",
+      "evidence": [
+        {
+          "quote": "[book-syn-01-e06] time=2026-01-01T00:06:00Z step=blind_solve objects=book-syn-01 attrs=error_code=answer_mismatch,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e06",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e07] time=2026-01-01T00:07:00Z step=editing objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e07",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e06] time=2026-01-02T00:06:00Z step=blind_solve objects=book-syn-02 attrs=error_code=answer_mismatch,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e06",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e07] time=2026-01-02T00:07:00Z step=editing objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e07",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-10",
+      "content": "build directly followed checks in 2 object-trace transitions.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-book-pipeline-syn",
+      "tenantId": "tenant-book-pipeline-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.6,
+      "candidateKind": "procedure",
+      "evidence": [
+        {
+          "quote": "[book-syn-01-e10] time=2026-01-01T00:10:00Z step=checks objects=book-syn-01 attrs=error_code=margin_violation,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e10",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-01-e11] time=2026-01-01T00:11:00Z step=build objects=book-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-01-e11",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e10] time=2026-01-02T00:10:00Z step=checks objects=book-syn-02 attrs=error_code=margin_violation,status=failed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e10",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[book-syn-02-e11] time=2026-01-02T00:11:00Z step=build objects=book-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/book-syn-02-e11",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/proc-question-review-02",
+      "content": "Observed this sequence for 2 question objects: draft -> blind_solve.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-question-review-syn",
+      "tenantId": "tenant-question-review-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.6,
+      "candidateKind": "procedure",
+      "evidence": [
+        {
+          "quote": "[q-syn-04-e01] time=2026-01-04T00:01:00Z step=draft objects=q-syn-04 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-04-e01",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-04-e02] time=2026-01-04T00:02:00Z step=blind_solve objects=q-syn-04 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-04-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-05-e01] time=2026-01-05T00:01:00Z step=draft objects=q-syn-05 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-05-e01",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-05-e02] time=2026-01-05T00:02:00Z step=blind_solve objects=q-syn-05 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-05-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/proc-question-review-03",
+      "content": "blind_solve directly followed draft in 5 object-trace transitions.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-question-review-syn",
+      "tenantId": "tenant-question-review-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.75,
+      "candidateKind": "procedure",
+      "evidence": [
+        {
+          "quote": "[q-syn-01-e01] time=2026-01-01T00:01:00Z step=draft objects=q-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-01-e01",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-05-e02] time=2026-01-05T00:02:00Z step=blind_solve objects=q-syn-05 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-05-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-01-e02] time=2026-01-01T00:02:00Z step=blind_solve objects=q-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-01-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-02-e01] time=2026-01-02T00:01:00Z step=draft objects=q-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-02-e01",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-02-e02] time=2026-01-02T00:02:00Z step=blind_solve objects=q-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-02-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-03-e01] time=2026-01-03T00:01:00Z step=draft objects=q-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-03-e01",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-03-e02] time=2026-01-03T00:02:00Z step=blind_solve objects=q-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-03-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-04-e01] time=2026-01-04T00:01:00Z step=draft objects=q-syn-04 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-04-e01",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-04-e02] time=2026-01-04T00:02:00Z step=blind_solve objects=q-syn-04 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-04-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-05-e01] time=2026-01-05T00:01:00Z step=draft objects=q-syn-05 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-05-e01",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/proc-question-review-04",
+      "content": "mismatch directly followed blind_solve in 3 object-trace transitions.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-question-review-syn",
+      "tenantId": "tenant-question-review-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.65,
+      "candidateKind": "procedure",
+      "evidence": [
+        {
+          "quote": "[q-syn-01-e02] time=2026-01-01T00:02:00Z step=blind_solve objects=q-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-01-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-01-e03] time=2026-01-01T00:03:00Z step=mismatch objects=q-syn-01 attrs=error_code=ambiguous_stem",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-01-e03",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-02-e02] time=2026-01-02T00:02:00Z step=blind_solve objects=q-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-02-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-02-e03] time=2026-01-02T00:03:00Z step=mismatch objects=q-syn-02 attrs=error_code=ambiguous_stem",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-02-e03",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-03-e02] time=2026-01-03T00:02:00Z step=blind_solve objects=q-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-03-e02",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-03-e03] time=2026-01-03T00:03:00Z step=mismatch objects=q-syn-03 attrs=error_code=distractor_overlap",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-03-e03",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/proc-question-review-05",
+      "content": "revision directly followed mismatch in 3 object-trace transitions.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-question-review-syn",
+      "tenantId": "tenant-question-review-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.65,
+      "candidateKind": "procedure",
+      "evidence": [
+        {
+          "quote": "[q-syn-01-e03] time=2026-01-01T00:03:00Z step=mismatch objects=q-syn-01 attrs=error_code=ambiguous_stem",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-01-e03",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-01-e04] time=2026-01-01T00:04:00Z step=revision objects=q-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-01-e04",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-02-e03] time=2026-01-02T00:03:00Z step=mismatch objects=q-syn-02 attrs=error_code=ambiguous_stem",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-02-e03",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-02-e04] time=2026-01-02T00:04:00Z step=revision objects=q-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-02-e04",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-03-e03] time=2026-01-03T00:03:00Z step=mismatch objects=q-syn-03 attrs=error_code=distractor_overlap",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-03-e03",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-03-e04] time=2026-01-03T00:04:00Z step=revision objects=q-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-03-e04",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    },
+    {
+      "id": "https://grounded-memory.org/process-miner/run#engram/proc-question-review-06",
+      "content": "blind_solve directly followed revision in 3 object-trace transitions.",
+      "tenant": "https://grounded-memory.org/process-miner/run#tenant/tenant-question-review-syn",
+      "tenantId": "tenant-question-review-syn",
+      "trustLevel": "reviewedData",
+      "status": "active",
+      "strength": 0.65,
+      "candidateKind": "procedure",
+      "evidence": [
+        {
+          "quote": "[q-syn-01-e04] time=2026-01-01T00:04:00Z step=revision objects=q-syn-01 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-01-e04",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-01-e05] time=2026-01-01T00:05:00Z step=blind_solve objects=q-syn-01 attrs=status=passed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-01-e05",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-02-e04] time=2026-01-02T00:04:00Z step=revision objects=q-syn-02 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-02-e04",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-02-e05] time=2026-01-02T00:05:00Z step=blind_solve objects=q-syn-02 attrs=status=passed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-02-e05",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-03-e04] time=2026-01-03T00:04:00Z step=revision objects=q-syn-03 attrs=",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-03-e04",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        },
+        {
+          "quote": "[q-syn-03-e05] time=2026-01-03T00:05:00Z step=blind_solve objects=q-syn-03 attrs=status=passed",
+          "sourceEvent": "https://grounded-memory.org/process-miner/run#event/q-syn-03-e05",
+          "verificationStatus": "verbatim",
+          "evidenceCheck": {
+            "checkedStatus": "verbatim",
+            "recordedStatus": "verbatim",
+            "passed": true,
+            "matchesRecorded": true
+          },
+          "page": null,
+          "line": 1,
+          "paragraph": null
+        }
+      ]
+    }
+  ],
+  "rejected_claims": [
+    {
+      "id": "https://grounded-memory.github.io/extractor/ns#claim/2228196d6c02cb0fb0bb39464b37a629cd2ddf2b583da9762584295c07789c26/held/0-4cbf55ebf9ce452b19639d979bc665315aa8bd9069ed8cdc40b378161ba2b4b3",
+      "content": "Ungrounded Budget Clause (entity: Concept)",
+      "tenant": "https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples",
+      "tenantId": "mvp-samples",
+      "trustLevel": "reviewedData",
+      "rejectionReason": "evidenceNotFound",
+      "quote": "This exact sentence does not appear anywhere in the source document.",
+      "sourceEvent": "https://grounded-memory.github.io/extractor/ns#event/0c2ac6972cd398121a338e9fc1506394d75df67d679bf272ad92dcf319895055",
+      "verificationStatus": "notFound",
+      "evidenceCheck": {
+        "checkedStatus": "notFound",
+        "recordedStatus": "notFound",
+        "passed": false,
+        "matchesRecorded": true
+      },
+      "page": 1,
+      "line": null,
+      "paragraph": null
+    },
+    {
+      "id": "https://grounded-memory.github.io/extractor/ns#claim/2228196d6c02cb0fb0bb39464b37a629cd2ddf2b583da9762584295c07789c26/held/1-291586b7767fcbbb95f9b2e697faba0e28c2bed484cd58a703363ae3133879ca",
+      "content": "Supplier -> missing_entity_ref (relation: CONTRADICTS)",
+      "tenant": "https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples",
+      "tenantId": "mvp-samples",
+      "trustLevel": "reviewedData",
+      "rejectionReason": "schemaViolation",
+      "quote": "Supplier",
+      "sourceEvent": "https://grounded-memory.github.io/extractor/ns#event/0c2ac6972cd398121a338e9fc1506394d75df67d679bf272ad92dcf319895055",
+      "verificationStatus": "verbatim",
+      "evidenceCheck": {
+        "checkedStatus": "verbatim",
+        "recordedStatus": "verbatim",
+        "passed": true,
+        "matchesRecorded": true
+      },
+      "page": 1,
+      "line": null,
+      "paragraph": null
+    },
+    {
+      "id": "https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/0-80d58b3fa664392cde7291f8a170636f541e081658ec82c2c636d242878cc40c",
+      "content": "Ungrounded Budget Clause (entity: Concept)",
+      "tenant": "https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples",
+      "tenantId": "mvp-samples",
+      "trustLevel": "reviewedData",
+      "rejectionReason": "evidenceNotFound",
+      "quote": "This exact sentence does not appear anywhere in the source document.",
+      "sourceEvent": "https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc",
+      "verificationStatus": "notFound",
+      "evidenceCheck": {
+        "checkedStatus": "notFound",
+        "recordedStatus": "notFound",
+        "passed": false,
+        "matchesRecorded": true
+      },
+      "page": null,
+      "line": null,
+      "paragraph": "paragraph 1"
+    },
+    {
+      "id": "https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/1-8945dd662742c4278f05ccb0a910bef0de88dca802cefc52818f0ecfc8b550e6",
+      "content": "보도일시 -> missing_entity_ref (relation: CONTRADICTS)",
+      "tenant": "https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples",
+      "tenantId": "mvp-samples",
+      "trustLevel": "reviewedData",
+      "rejectionReason": "schemaViolation",
+      "quote": "보도일시",
+      "sourceEvent": "https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc",
+      "verificationStatus": "verbatim",
+      "evidenceCheck": {
+        "checkedStatus": "verbatim",
+        "recordedStatus": "verbatim",
+        "passed": true,
+        "matchesRecorded": true
+      },
+      "page": null,
+      "line": null,
+      "paragraph": "paragraph 1"
+    },
+    {
+      "id": "https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/0-a903c8b6e23fdbe55c669a815cbab94b6de9b705a0959f41817470ff11430b7e",
+      "content": "Ungrounded Budget Clause (entity: Concept)",
+      "tenant": "https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples",
+      "tenantId": "mvp-samples",
+      "trustLevel": "reviewedData",
+      "rejectionReason": "evidenceNotFound",
+      "quote": "This exact sentence does not appear anywhere in the source document.",
+      "sourceEvent": "https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c",
+      "verificationStatus": "notFound",
+      "evidenceCheck": {
+        "checkedStatus": "notFound",
+        "recordedStatus": "notFound",
+        "passed": false,
+        "matchesRecorded": true
+      },
+      "page": null,
+      "line": null,
+      "paragraph": null
+    },
+    {
+      "id": "https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/1-fb27b9718319b1f4c99a7a2c34a63b900a95bf138d54a9776470f1125ee3bfc6",
+      "content": "Agent -> missing_entity_ref (relation: CONTRADICTS)",
+      "tenant": "https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples",
+      "tenantId": "mvp-samples",
+      "trustLevel": "reviewedData",
+      "rejectionReason": "schemaViolation",
+      "quote": "Agent",
+      "sourceEvent": "https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c",
+      "verificationStatus": "verbatim",
+      "evidenceCheck": {
+        "checkedStatus": "verbatim",
+        "recordedStatus": "verbatim",
+        "passed": true,
+        "matchesRecorded": true
+      },
+      "page": null,
+      "line": 1,
+      "paragraph": null
+    }
+  ]
+}

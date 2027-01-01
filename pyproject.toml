@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "grounded-eval"
+version = "0.1.0"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = ["mcp>=1.9,<2", "rdflib>=7.1,<8", "pyshacl>=0.30,<1", "tzdata>=2024.1; platform_system == 'Windows'"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["grounded_eval"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"vendor" = "grounded_eval/_data/vendor"
+"tasks" = "grounded_eval/_data/tasks"
+
+[tool.hatch.build.targets.sdist]
+include = ["/grounded_eval", "/vendor", "/tasks", "/tests", "/README.md", "/LICENSE"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

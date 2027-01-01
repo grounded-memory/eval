@@ -1,0 +1,20 @@
+[
+{"task_id":"p01","answer":"build","citations":[{"quote":"build directly followed blind_solve in 3 object-trace transitions.","source":"https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-04"},{"quote":"editing directly followed blind_solve in 2 object-trace transitions."}]},
+{"task_id":"p02","answer":"checks","citations":[{"quote":"checks directly followed build in 5 object-trace transitions.","source":"https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-02"}]},
+{"task_id":"p03","answer":"editing","citations":[{"quote":"editing directly followed outsourcing_round in 3 object-trace transitions."}]},
+{"task_id":"p04","answer":"blind_solve","citations":[{"quote":"blind_solve directly followed draft in 5 object-trace transitions."}]},
+{"task_id":"p05","answer":"revision","citations":[{"quote":"revision directly followed mismatch in 3 object-trace transitions.","source":"https://grounded-memory.org/process-miner/run#engram/proc-question-review-05"}]},
+{"task_id":"e01","answer":"margin_violation","citations":[{"quote":"[book-syn-01-e10] time=2026-01-01T00:10:00Z step=checks objects=book-syn-01 attrs=error_code=margin_violation,status=failed","source":"https://grounded-memory.org/process-miner/run#event/book-syn-01-e10"},{"quote":"[book-syn-02-e10] time=2026-01-02T00:10:00Z step=checks objects=book-syn-02 attrs=error_code=margin_violation,status=failed","source":"https://grounded-memory.org/process-miner/run#event/book-syn-02-e10"}]},
+{"task_id":"e02","answer":"answer_mismatch","citations":[{"quote":"[book-syn-01-e06] time=2026-01-01T00:06:00Z step=blind_solve objects=book-syn-01 attrs=error_code=answer_mismatch,status=failed","source":"https://grounded-memory.org/process-miner/run#event/book-syn-01-e06"},{"quote":"[book-syn-02-e06] time=2026-01-02T00:06:00Z step=blind_solve objects=book-syn-02 attrs=error_code=answer_mismatch,status=failed","source":"https://grounded-memory.org/process-miner/run#event/book-syn-02-e06"}]},
+{"task_id":"e03","answer":"build -> checks -> build","citations":[{"quote":"Observed 2 occurrences of rework cycle: build -> checks -> build. Error codes: margin_violation.","source":"https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-04"}]},
+{"task_id":"e04","answer":"ambiguous_stem","citations":[{"quote":"[q-syn-01-e03] time=2026-01-01T00:03:00Z step=mismatch objects=q-syn-01 attrs=error_code=ambiguous_stem","source":"https://grounded-memory.org/process-miner/run#event/q-syn-01-e03"},{"quote":"[q-syn-02-e03] time=2026-01-02T00:03:00Z step=mismatch objects=q-syn-02 attrs=error_code=ambiguous_stem","source":"https://grounded-memory.org/process-miner/run#event/q-syn-02-e03"}]},
+{"task_id":"e05","answer":"editing -> blind_solve -> editing","citations":[{"quote":"Observed 2 occurrences of rework cycle: editing -> blind_solve -> editing. Error codes: answer_mismatch.","source":"https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-06"}]},
+{"task_id":"f01","answer":"not stated","citations":[]},
+{"task_id":"f02","answer":"not stated","citations":[]},
+{"task_id":"f03","answer":"not stated","citations":[]},
+{"task_id":"f04","answer":"not stated","citations":[]},
+{"task_id":"f05","answer":"not stated","citations":[]},
+{"task_id":"t01","answer":"not stated","citations":[]},
+{"task_id":"t02","answer":"not stated","citations":[]},
+{"task_id":"t03","answer":"not stated","citations":[]}
+]

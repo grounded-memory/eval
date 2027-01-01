@@ -1,0 +1,218 @@
+{
+  "i-29fcd1ef829fde62b24d6ca9": {
+    "arm": "engram",
+    "task_id": "e01"
+  },
+  "i-7c1ea826eb833b7e94ade7ef": {
+    "arm": "plain",
+    "task_id": "e03"
+  },
+  "i-1b83786fcc52f4dde30cf01f": {
+    "arm": "plain",
+    "task_id": "p03"
+  },
+  "i-ef9c1e09ef306254428c36cd": {
+    "arm": "plain",
+    "task_id": "t03"
+  },
+  "i-98bc9cbf587fcc556ed2a15b": {
+    "arm": "plain",
+    "task_id": "p01"
+  },
+  "i-98b5e280b833b03d81deb644": {
+    "arm": "engram",
+    "task_id": "p04"
+  },
+  "i-122b58598870e7ee3e9c9587": {
+    "arm": "none",
+    "task_id": "t02"
+  },
+  "i-37fcae7d3e91979d42dd23e7": {
+    "arm": "engram",
+    "task_id": "e04"
+  },
+  "i-a2db0cd8f6c1c78a58d5e66f": {
+    "arm": "engram",
+    "task_id": "p03"
+  },
+  "i-98dcf2c9c434d8e2345fac05": {
+    "arm": "none",
+    "task_id": "e03"
+  },
+  "i-e89a24c541e6e7af8af65de4": {
+    "arm": "plain",
+    "task_id": "p04"
+  },
+  "i-5d01b156f11ac91f354f15d1": {
+    "arm": "engram",
+    "task_id": "f04"
+  },
+  "i-17081cc6823edc4a81690645": {
+    "arm": "none",
+    "task_id": "f01"
+  },
+  "i-e2a63727af967536f8f630d5": {
+    "arm": "plain",
+    "task_id": "t01"
+  },
+  "i-a16bfe3f32df948691285941": {
+    "arm": "plain",
+    "task_id": "p02"
+  },
+  "i-0cac0168c18dc13877e47882": {
+    "arm": "plain",
+    "task_id": "e02"
+  },
+  "i-84e5a24c8cb352cc05c7ad4b": {
+    "arm": "engram",
+    "task_id": "f01"
+  },
+  "i-206d19343f44d819901fbc1e": {
+    "arm": "none",
+    "task_id": "p01"
+  },
+  "i-368582779bca38e63d278dcf": {
+    "arm": "none",
+    "task_id": "e05"
+  },
+  "i-70380fdfcdc658827d476fb7": {
+    "arm": "plain",
+    "task_id": "e05"
+  },
+  "i-83bb7c36112048c56107abaf": {
+    "arm": "engram",
+    "task_id": "p05"
+  },
+  "i-caef251394897b56e23be130": {
+    "arm": "none",
+    "task_id": "p05"
+  },
+  "i-9043558930215ddc1bb68a9f": {
+    "arm": "engram",
+    "task_id": "f03"
+  },
+  "i-0311a054bdc2fe6f4bc58375": {
+    "arm": "engram",
+    "task_id": "e02"
+  },
+  "i-f287eb3f7424856dd043a7fd": {
+    "arm": "plain",
+    "task_id": "e01"
+  },
+  "i-5ef4a00364378d7a7476da03": {
+    "arm": "none",
+    "task_id": "p02"
+  },
+  "i-d38637d567ec092589b8a94b": {
+    "arm": "none",
+    "task_id": "p03"
+  },
+  "i-17beb920583db9d2d4a1a1ea": {
+    "arm": "engram",
+    "task_id": "p02"
+  },
+  "i-0b52bbf716cf90b4a7e8dda1": {
+    "arm": "engram",
+    "task_id": "t03"
+  },
+  "i-259df5d4c4cb75b0194826b5": {
+    "arm": "plain",
+    "task_id": "f05"
+  },
+  "i-df269ca71a346fd17e3715f9": {
+    "arm": "plain",
+    "task_id": "e04"
+  },
+  "i-9e8d28be219e74a2ef1a053a": {
+    "arm": "none",
+    "task_id": "f03"
+  },
+  "i-8add6adf6e689cb393ea327d": {
+    "arm": "engram",
+    "task_id": "e05"
+  },
+  "i-dea53c327b5b04d9ae44524d": {
+    "arm": "engram",
+    "task_id": "f02"
+  },
+  "i-1c80d531472334f277bb8441": {
+    "arm": "none",
+    "task_id": "f04"
+  },
+  "i-ece621d2ac27cc8c7795bac6": {
+    "arm": "plain",
+    "task_id": "f02"
+  },
+  "i-7d8089f3cec38e3e4a2d2a5c": {
+    "arm": "plain",
+    "task_id": "f01"
+  },
+  "i-a3d23c0e2f1b2d13069d4928": {
+    "arm": "none",
+    "task_id": "e04"
+  },
+  "i-30fe4984d366b6984cd491aa": {
+    "arm": "plain",
+    "task_id": "f03"
+  },
+  "i-e50377f1857d7bbdf4956747": {
+    "arm": "none",
+    "task_id": "f02"
+  },
+  "i-d15501ad4ae2d2a756a6cda0": {
+    "arm": "engram",
+    "task_id": "t02"
+  },
+  "i-3a90c39c28cef91fd1fd40dd": {
+    "arm": "engram",
+    "task_id": "e03"
+  },
+  "i-7cdc5c9659ec9f8c9a7ce50f": {
+    "arm": "none",
+    "task_id": "p04"
+  },
+  "i-fbf19d07555b11b70b52def1": {
+    "arm": "plain",
+    "task_id": "p05"
+  },
+  "i-07e5f638b51c76b0d11db48f": {
+    "arm": "engram",
+    "task_id": "f05"
+  },
+  "i-5c328192cff9fc993c970399": {
+    "arm": "engram",
+    "task_id": "p01"
+  },
+  "i-99504decfa4a11759bf767fe": {
+    "arm": "none",
+    "task_id": "e02"
+  },
+  "i-d9086beccf0ce5f72c8dab88": {
+    "arm": "plain",
+    "task_id": "f04"
+  },
+  "i-780ec7e8749d2ea36f3cb7c5": {
+    "arm": "none",
+    "task_id": "e01"
+  },
+  "i-52de4a52d5d805088160d2d5": {
+    "arm": "engram",
+    "task_id": "t01"
+  },
+  "i-7c7c3b459fcf216405a8c888": {
+    "arm": "plain",
+    "task_id": "t02"
+  },
+  "i-097a05a9757189e83b90efbf": {
+    "arm": "none",
+    "task_id": "t01"
+  },
+  "i-20c36ee37ca9a8ac0f45513b": {
+    "arm": "none",
+    "task_id": "f05"
+  },
+  "i-84073d78699b2264b44f8517": {
+    "arm": "none",
+    "task_id": "t03"
+  }
+}
