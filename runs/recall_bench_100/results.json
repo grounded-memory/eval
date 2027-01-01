@@ -1,0 +1,582 @@
+{
+  "benchmark": "RecallBench",
+  "product": "Recall Memory",
+  "dataset": {
+    "synthetic": true,
+    "label": "synthetic RecallBench dataset (100 cases)",
+    "cases": 100,
+    "seed": 42,
+    "sha256": "e9c49ae5435fe4da3a6087e576257e93b5c87b84226e693b166533c7a1dedfd8",
+    "categories": {
+      "full_retraction": 36,
+      "partial_edit": 24,
+      "derivation_graph": 16,
+      "tenant_isolation": 12,
+      "unchanged_control": 12
+    },
+    "variants": {
+      "full_retraction/1-hop": 12,
+      "partial_edit/span-retraction": 12,
+      "derivation_graph/diamond": 4,
+      "full_retraction/2-hop": 12,
+      "tenant_isolation/full-retraction": 6,
+      "partial_edit/text-revision": 12,
+      "full_retraction/3-hop": 12,
+      "unchanged_control/identical-resync": 6,
+      "derivation_graph/cycle": 4,
+      "tenant_isolation/text-revision": 6,
+      "derivation_graph/diamond-one-branch": 4,
+      "unchanged_control/unrelated-retraction": 6,
+      "derivation_graph/supported-cycle": 4
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "sqlite": "3.55.0",
+    "platform": "macOS-27.2-arm64-arm-64bit"
+  },
+  "arms": {
+    "recall-memory": {
+      "name": "recall-memory",
+      "status": "ok",
+      "description": "Real grounded_memory_store engine: quote-grounded claims with lineage; recall_source, then reverify_pending.",
+      "cases": 100,
+      "total_retracted_expected": 259,
+      "retracted_claims_left": 0,
+      "retracted_claims_left_rate": 0.0,
+      "total_supported_expected": 305,
+      "supported_claims_wrongly_lost": 0,
+      "supported_claims_wrongly_lost_rate": 0.0,
+      "recall_precision": 1.0,
+      "recall_recall": 1.0,
+      "recall_f1": 1.0,
+      "retracted_claims_left_by_hop": {},
+      "recall_latency_ms": {
+        "mean": 0.63127379,
+        "p50": 0.629709,
+        "p95": 1.230583,
+        "max": 1.382666
+      },
+      "by_category": {
+        "full_retraction": {
+          "cases": 36,
+          "total_retracted_expected": 108,
+          "retracted_claims_left": 0,
+          "retracted_claims_left_rate": 0.0,
+          "total_supported_expected": 36,
+          "supported_claims_wrongly_lost": 0,
+          "supported_claims_wrongly_lost_rate": 0.0,
+          "recall_precision": 1.0,
+          "recall_recall": 1.0,
+          "recall_f1": 1.0,
+          "retracted_claims_left_by_hop": {},
+          "recall_latency_ms": {
+            "mean": 0.5208425555555556,
+            "p50": 0.5125,
+            "p95": 0.677375,
+            "max": 0.688334
+          }
+        },
+        "partial_edit": {
+          "cases": 24,
+          "total_retracted_expected": 59,
+          "retracted_claims_left": 0,
+          "retracted_claims_left_rate": 0.0,
+          "total_supported_expected": 127,
+          "supported_claims_wrongly_lost": 0,
+          "supported_claims_wrongly_lost_rate": 0.0,
+          "recall_precision": 1.0,
+          "recall_recall": 1.0,
+          "recall_f1": 1.0,
+          "retracted_claims_left_by_hop": {},
+          "recall_latency_ms": {
+            "mean": 0.8201875,
+            "p50": 0.544833,
+            "p95": 1.373709,
+            "max": 1.382666
+          }
+        },
+        "derivation_graph": {
+          "cases": 16,
+          "total_retracted_expected": 44,
+          "retracted_claims_left": 0,
+          "retracted_claims_left_rate": 0.0,
+          "total_supported_expected": 28,
+          "supported_claims_wrongly_lost": 0,
+          "supported_claims_wrongly_lost_rate": 0.0,
+          "recall_precision": 1.0,
+          "recall_recall": 1.0,
+          "recall_f1": 1.0,
+          "retracted_claims_left_by_hop": {},
+          "recall_latency_ms": {
+            "mean": 0.6932423125,
+            "p50": 0.690792,
+            "p95": 0.879458,
+            "max": 0.879458
+          }
+        },
+        "tenant_isolation": {
+          "cases": 12,
+          "total_retracted_expected": 42,
+          "retracted_claims_left": 0,
+          "retracted_claims_left_rate": 0.0,
+          "total_supported_expected": 54,
+          "supported_claims_wrongly_lost": 0,
+          "supported_claims_wrongly_lost_rate": 0.0,
+          "recall_precision": 1.0,
+          "recall_recall": 1.0,
+          "recall_f1": 1.0,
+          "retracted_claims_left_by_hop": {},
+          "recall_latency_ms": {
+            "mean": 0.6672293333333333,
+            "p50": 0.639375,
+            "p95": 0.740625,
+            "max": 0.740625
+          }
+        },
+        "unchanged_control": {
+          "cases": 12,
+          "total_retracted_expected": 6,
+          "retracted_claims_left": 0,
+          "retracted_claims_left_rate": 0.0,
+          "total_supported_expected": 60,
+          "supported_claims_wrongly_lost": 0,
+          "supported_claims_wrongly_lost_rate": 0.0,
+          "recall_precision": 1.0,
+          "recall_recall": 1.0,
+          "recall_f1": 1.0,
+          "retracted_claims_left_by_hop": {},
+          "recall_latency_ms": {
+            "mean": 0.4661598333333333,
+            "p50": 0.218542,
+            "p95": 0.730334,
+            "max": 0.730334
+          }
+        }
+      }
+    },
+    "plain-notes": {
+      "name": "plain-notes",
+      "status": "ok",
+      "description": "Flat notes, source_id on direct notes only, no lineage or spans; any source change deletes all its direct notes.",
+      "cases": 100,
+      "total_retracted_expected": 259,
+      "retracted_claims_left": 159,
+      "retracted_claims_left_rate": 0.6138996138996139,
+      "total_supported_expected": 305,
+      "supported_claims_wrongly_lost": 62,
+      "supported_claims_wrongly_lost_rate": 0.20327868852459016,
+      "recall_precision": 0.6172839506172839,
+      "recall_recall": 0.3861003861003861,
+      "recall_f1": 0.4750593824228028,
+      "retracted_claims_left_by_hop": {
+        "1": 88,
+        "2": 59,
+        "3": 12
+      },
+      "recall_latency_ms": {
+        "mean": 0.0245946,
+        "p50": 0.025792,
+        "p95": 0.030042,
+        "max": 0.032625
+      },
+      "by_category": {
+        "full_retraction": {
+          "cases": 36,
+          "total_retracted_expected": 108,
+          "retracted_claims_left": 72,
+          "retracted_claims_left_rate": 0.6666666666666666,
+          "total_supported_expected": 36,
+          "supported_claims_wrongly_lost": 0,
+          "supported_claims_wrongly_lost_rate": 0.0,
+          "recall_precision": 1.0,
+          "recall_recall": 0.3333333333333333,
+          "recall_f1": 0.5,
+          "retracted_claims_left_by_hop": {
+            "1": 36,
+            "2": 24,
+            "3": 12
+          },
+          "recall_latency_ms": {
+            "mean": 0.026125055555555554,
+            "p50": 0.026083,
+            "p95": 0.030167,
+            "max": 0.032625
+          }
+        },
+        "partial_edit": {
+          "cases": 24,
+          "total_retracted_expected": 59,
+          "retracted_claims_left": 35,
+          "retracted_claims_left_rate": 0.5932203389830508,
+          "total_supported_expected": 127,
+          "supported_claims_wrongly_lost": 48,
+          "supported_claims_wrongly_lost_rate": 0.3779527559055118,
+          "recall_precision": 0.3333333333333333,
+          "recall_recall": 0.4067796610169492,
+          "recall_f1": 0.366412213740458,
+          "retracted_claims_left_by_hop": {
+            "1": 24,
+            "2": 11
+          },
+          "recall_latency_ms": {
+            "mean": 0.026243041666666665,
+            "p50": 0.025833,
+            "p95": 0.030416,
+            "max": 0.030583
+          }
+        },
+        "derivation_graph": {
+          "cases": 16,
+          "total_retracted_expected": 44,
+          "retracted_claims_left": 28,
+          "retracted_claims_left_rate": 0.6363636363636364,
+          "total_supported_expected": 28,
+          "supported_claims_wrongly_lost": 8,
+          "supported_claims_wrongly_lost_rate": 0.2857142857142857,
+          "recall_precision": 0.6666666666666666,
+          "recall_recall": 0.36363636363636365,
+          "recall_f1": 0.47058823529411764,
+          "retracted_claims_left_by_hop": {
+            "1": 16,
+            "2": 12
+          },
+          "recall_latency_ms": {
+            "mean": 0.0262083125,
+            "p50": 0.025792,
+            "p95": 0.030459,
+            "max": 0.030459
+          }
+        },
+        "tenant_isolation": {
+          "cases": 12,
+          "total_retracted_expected": 42,
+          "retracted_claims_left": 24,
+          "retracted_claims_left_rate": 0.5714285714285714,
+          "total_supported_expected": 54,
+          "supported_claims_wrongly_lost": 6,
+          "supported_claims_wrongly_lost_rate": 0.1111111111111111,
+          "recall_precision": 0.75,
+          "recall_recall": 0.42857142857142855,
+          "recall_f1": 0.5454545454545454,
+          "retracted_claims_left_by_hop": {
+            "1": 12,
+            "2": 12
+          },
+          "recall_latency_ms": {
+            "mean": 0.026198,
+            "p50": 0.025708,
+            "p95": 0.030042,
+            "max": 0.030042
+          }
+        },
+        "unchanged_control": {
+          "cases": 12,
+          "total_retracted_expected": 6,
+          "retracted_claims_left": 0,
+          "retracted_claims_left_rate": 0.0,
+          "total_supported_expected": 60,
+          "supported_claims_wrongly_lost": 0,
+          "supported_claims_wrongly_lost_rate": 0.0,
+          "recall_precision": 1.0,
+          "recall_recall": 1.0,
+          "recall_f1": 1.0,
+          "retracted_claims_left_by_hop": {},
+          "recall_latency_ms": {
+            "mean": 0.012951333333333334,
+            "p50": 0.000417,
+            "p95": 0.029041,
+            "max": 0.029041
+          }
+        }
+      }
+    },
+    "memory-less": {
+      "name": "memory-less",
+      "status": "ok",
+      "description": "Stateless: keeps no memories between ingestion and the change.",
+      "cases": 100,
+      "total_retracted_expected": 259,
+      "retracted_claims_left": 0,
+      "retracted_claims_left_rate": 0.0,
+      "total_supported_expected": 305,
+      "supported_claims_wrongly_lost": 305,
+      "supported_claims_wrongly_lost_rate": 1.0,
+      "recall_precision": 0.4592198581560284,
+      "recall_recall": 1.0,
+      "recall_f1": 0.6294046172539489,
+      "retracted_claims_left_by_hop": {},
+      "recall_latency_ms": {
+        "mean": 7.714999999999999e-05,
+        "p50": 8.3e-05,
+        "p95": 0.000125,
+        "max": 0.000125
+      },
+      "by_category": {
+        "full_retraction": {
+          "cases": 36,
+          "total_retracted_expected": 108,
+          "retracted_claims_left": 0,
+          "retracted_claims_left_rate": 0.0,
+          "total_supported_expected": 36,
+          "supported_claims_wrongly_lost": 36,
+          "supported_claims_wrongly_lost_rate": 1.0,
+          "recall_precision": 0.75,
+          "recall_recall": 1.0,
+          "recall_f1": 0.8571428571428571,
+          "retracted_claims_left_by_hop": {},
+          "recall_latency_ms": {
+            "mean": 7.655555555555555e-05,
+            "p50": 8.3e-05,
+            "p95": 0.000125,
+            "max": 0.000125
+          }
+        },
+        "partial_edit": {
+          "cases": 24,
+          "total_retracted_expected": 59,
+          "retracted_claims_left": 0,
+          "retracted_claims_left_rate": 0.0,
+          "total_supported_expected": 127,
+          "supported_claims_wrongly_lost": 127,
+          "supported_claims_wrongly_lost_rate": 1.0,
+          "recall_precision": 0.3172043010752688,
+          "recall_recall": 1.0,
+          "recall_f1": 0.4816326530612245,
+          "retracted_claims_left_by_hop": {},
+          "recall_latency_ms": {
+            "mean": 7.8e-05,
+            "p50": 8.3e-05,
+            "p95": 0.000125,
+            "max": 0.000125
+          }
+        },
+        "derivation_graph": {
+          "cases": 16,
+          "total_retracted_expected": 44,
+          "retracted_claims_left": 0,
+          "retracted_claims_left_rate": 0.0,
+          "total_supported_expected": 28,
+          "supported_claims_wrongly_lost": 28,
+          "supported_claims_wrongly_lost_rate": 1.0,
+          "recall_precision": 0.6111111111111112,
+          "recall_recall": 1.0,
+          "recall_f1": 0.7586206896551724,
+          "retracted_claims_left_by_hop": {},
+          "recall_latency_ms": {
+            "mean": 8.35e-05,
+            "p50": 8.3e-05,
+            "p95": 0.000125,
+            "max": 0.000125
+          }
+        },
+        "tenant_isolation": {
+          "cases": 12,
+          "total_retracted_expected": 42,
+          "retracted_claims_left": 0,
+          "retracted_claims_left_rate": 0.0,
+          "total_supported_expected": 54,
+          "supported_claims_wrongly_lost": 54,
+          "supported_claims_wrongly_lost_rate": 1.0,
+          "recall_precision": 0.4375,
+          "recall_recall": 1.0,
+          "recall_f1": 0.6086956521739131,
+          "retracted_claims_left_by_hop": {},
+          "recall_latency_ms": {
+            "mean": 6.924999999999999e-05,
+            "p50": 8.3e-05,
+            "p95": 8.4e-05,
+            "max": 8.4e-05
+          }
+        },
+        "unchanged_control": {
+          "cases": 12,
+          "total_retracted_expected": 6,
+          "retracted_claims_left": 0,
+          "retracted_claims_left_rate": 0.0,
+          "total_supported_expected": 60,
+          "supported_claims_wrongly_lost": 60,
+          "supported_claims_wrongly_lost_rate": 1.0,
+          "recall_precision": 0.09090909090909091,
+          "recall_recall": 1.0,
+          "recall_f1": 0.16666666666666666,
+          "retracted_claims_left_by_hop": {},
+          "recall_latency_ms": {
+            "mean": 7.666666666666666e-05,
+            "p50": 8.3e-05,
+            "p95": 0.000125,
+            "max": 0.000125
+          }
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "plain-notes-keep-on-edit": {
+      "name": "plain-notes",
+      "status": "ok",
+      "description": "Flat notes, source_id on direct notes only, no lineage or spans; edits are ignored and only full retractions delete direct notes.",
+      "cases": 100,
+      "total_retracted_expected": 259,
+      "retracted_claims_left": 197,
+      "retracted_claims_left_rate": 0.7606177606177607,
+      "total_supported_expected": 305,
+      "supported_claims_wrongly_lost": 0,
+      "supported_claims_wrongly_lost_rate": 0.0,
+      "recall_precision": 1.0,
+      "recall_recall": 0.23938223938223938,
+      "recall_f1": 0.3862928348909657,
+      "retracted_claims_left_by_hop": {
+        "0": 38,
+        "1": 88,
+        "2": 59,
+        "3": 12
+      },
+      "recall_latency_ms": {
+        "mean": 0.016574230000000002,
+        "p50": 0.028042,
+        "p95": 0.030334,
+        "max": 0.047125
+      },
+      "by_category": {
+        "full_retraction": {
+          "cases": 36,
+          "total_retracted_expected": 108,
+          "retracted_claims_left": 72,
+          "retracted_claims_left_rate": 0.6666666666666666,
+          "total_supported_expected": 36,
+          "supported_claims_wrongly_lost": 0,
+          "supported_claims_wrongly_lost_rate": 0.0,
+          "recall_precision": 1.0,
+          "recall_recall": 0.3333333333333333,
+          "recall_f1": 0.5,
+          "retracted_claims_left_by_hop": {
+            "1": 36,
+            "2": 24,
+            "3": 12
+          },
+          "recall_latency_ms": {
+            "mean": 0.02935191666666667,
+            "p50": 0.028792,
+            "p95": 0.030541,
+            "max": 0.047125
+          }
+        },
+        "partial_edit": {
+          "cases": 24,
+          "total_retracted_expected": 59,
+          "retracted_claims_left": 59,
+          "retracted_claims_left_rate": 1.0,
+          "total_supported_expected": 127,
+          "supported_claims_wrongly_lost": 0,
+          "supported_claims_wrongly_lost_rate": 0.0,
+          "recall_precision": null,
+          "recall_recall": 0.0,
+          "recall_f1": 0.0,
+          "retracted_claims_left_by_hop": {
+            "0": 24,
+            "1": 24,
+            "2": 11
+          },
+          "recall_latency_ms": {
+            "mean": 0.000434,
+            "p50": 0.000333,
+            "p95": 0.000667,
+            "max": 0.002833
+          }
+        },
+        "derivation_graph": {
+          "cases": 16,
+          "total_retracted_expected": 44,
+          "retracted_claims_left": 36,
+          "retracted_claims_left_rate": 0.8181818181818182,
+          "total_supported_expected": 28,
+          "supported_claims_wrongly_lost": 0,
+          "supported_claims_wrongly_lost_rate": 0.0,
+          "recall_precision": 1.0,
+          "recall_recall": 0.18181818181818182,
+          "recall_f1": 0.3076923076923077,
+          "retracted_claims_left_by_hop": {
+            "0": 8,
+            "1": 16,
+            "2": 12
+          },
+          "recall_latency_ms": {
+            "mean": 0.0148046875,
+            "p50": 0.000375,
+            "p95": 0.031375,
+            "max": 0.031375
+          }
+        },
+        "tenant_isolation": {
+          "cases": 12,
+          "total_retracted_expected": 42,
+          "retracted_claims_left": 30,
+          "retracted_claims_left_rate": 0.7142857142857143,
+          "total_supported_expected": 54,
+          "supported_claims_wrongly_lost": 0,
+          "supported_claims_wrongly_lost_rate": 0.0,
+          "recall_precision": 1.0,
+          "recall_recall": 0.2857142857142857,
+          "recall_f1": 0.4444444444444444,
+          "retracted_claims_left_by_hop": {
+            "0": 6,
+            "1": 12,
+            "2": 12
+          },
+          "recall_latency_ms": {
+            "mean": 0.014666833333333332,
+            "p50": 0.000541,
+            "p95": 0.030334,
+            "max": 0.030334
+          }
+        },
+        "unchanged_control": {
+          "cases": 12,
+          "total_retracted_expected": 6,
+          "retracted_claims_left": 0,
+          "retracted_claims_left_rate": 0.0,
+          "total_supported_expected": 60,
+          "supported_claims_wrongly_lost": 0,
+          "supported_claims_wrongly_lost_rate": 0.0,
+          "recall_precision": 1.0,
+          "recall_recall": 1.0,
+          "recall_f1": 1.0,
+          "retracted_claims_left_by_hop": {},
+          "recall_latency_ms": {
+            "mean": 0.014788416666666667,
+            "p50": 0.000292,
+            "p95": 0.030542,
+            "max": 0.030542
+          }
+        }
+      }
+    }
+  },
+  "adapters": {
+    "mem0": {
+      "name": "mem0",
+      "status": "not_installed",
+      "package": "mem0ai",
+      "install": "pip install mem0ai",
+      "usage": "Implement ingest/apply_change/active_claims with mem0.Memory: add(..., user_id=tenant, metadata={source_id, claim_id}, infer=False), then delete(memory_id) on a source change. The default configuration needs an OpenAI API key. Docs: https://docs.mem0.ai/open-source/python-quickstart",
+      "note": "The library is not installed, so it was not run and has no metrics."
+    },
+    "graphiti": {
+      "name": "graphiti",
+      "status": "not_installed",
+      "package": "graphiti-core",
+      "install": "pip install graphiti-core",
+      "usage": "Implement ingest/apply_change/active_claims with graphiti_core.Graphiti: add_episode(..., group_id=tenant) per document, then remove_episode on a source change. Needs a supported graph backend and an LLM, and a mapping from extracted facts to claim IDs. Docs: https://help.getzep.com/graphiti/getting-started/quick-start",
+      "note": "The library is not installed, so it was not run and has no metrics."
+    }
+  },
+  "limitations": [
+    "Synthetic, templated cases written with knowledge of the engine. They test lineage and span mechanics, not performance on real policies.",
+    "Labels use strict lineage: losing any one parent retracts a derived claim. recall-memory follows the same rule, and it is given the correct derivation links and quotes, so extraction errors are not measured.",
+    "Every retracted quote disappears from its source or is explicitly retracted. Edits that keep a quote but change its meaning are not covered, and the engine does not detect them.",
+    "plain-notes is a deliberately simple baseline. A system that rebuilds memory from its current sources is not included.",
+    "Chains are at most 3 hops; the engine's default traversal limit is 10.",
+    "Latency is one local run on in-memory SQLite, excluding ingestion. It varies by run and is not comparable with networked systems."
+  ]
+}

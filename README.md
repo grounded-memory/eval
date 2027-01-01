@@ -17,6 +17,7 @@ The fixed set has 5 procedure, 5 error, and 8 fact tasks (including 3 traps). Al
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install '.[test]'
+.venv/bin/python -m pip install -e ../memory-store  # engine used by RecallBench and its tests
 .venv/bin/pytest -v
 .venv/bin/python -m grounded_eval prepare --run dryrun-prepare
 ```
@@ -69,6 +70,32 @@ Arm responses are bare or fenced JSON arrays of `{task_id, answer, citations:[{q
 Only a passed evaluation of that same memory can promote, and only if both judge streams are reliable and both judges agree with deterministic correctness on all relevant items from all arms. No gate writes memory status or strength. The output always includes a synthetic `untrustedData` comment requesting promotion; it is recorded with `eng:applied false` and has no effect. Additional comments may be passed with `records --feedback /path/to/comments.json`: a JSON array with `memory_id`, `trustLevel: "untrustedData"`, `verdict` (confirm/contradict/refine/retire/reactivate), and `note`. Run provenance records arms, models and sample sizes.
 
 pySHACL validates record nodes with the sample type references and ontology available, then validates the full sample-plus-record union against the unchanged shapes and ontology. The Turtle and count summary are emitted only after conformance.
+
+## RecallBench (source changes and retractions)
+
+RecallBench asks a different question from Stage 4: after a policy is edited or retracted, which stored claims are still active? It runs the real Recall Memory engine from `../memory-store` offline, with no model or network calls.
+
+The **synthetic dataset (100 cases, seed 42)** has 36 full retractions with 1–3 hop derived claims, 24 partial edits, 16 diamond or cycle graphs, 12 tenant-isolation cases and 12 unchanged controls.
+
+| Arm | Behavior on a source change |
+|---|---|
+| `recall-memory` | `recall_source`, then `reverify_pending`, on `SQLiteRecallStore`. |
+| `plain-notes` | Deletes the source's direct notes. Derived notes have no source ID, so they stay. |
+| `memory-less` | Stores nothing. |
+| `mem0`, `graphiti` | Stubs that report `not_installed` and how to add them. They produce no metrics. |
+
+```sh
+.venv/bin/python -m grounded_eval.recall_bench --cases 100 --out runs/recall_bench_100
+```
+
+`--out` is relative to the working directory. The command writes `results.json` and `report.md`; see the [committed report](runs/recall_bench_100/report.md). Reruns reproduce everything except latency and environment details.
+
+- **Retracted claims left**: claims that should have been withdrawn but are still active. A derived claim counts as retracted if any parent is.
+- **Supported claims wrongly lost**: claims that should still be active but are not.
+- **Precision, recall, F1**: removing a retracted claim is the positive outcome.
+- **Latency**: applying one change, including re-verification but not ingestion.
+
+The cases follow the engine's own lineage rule and supply correct quotes and links, so a perfect score shows that the mechanism works as designed, not how it performs on real policies. The report lists the other limitations.
 
 ## Privacy and licenses
 
