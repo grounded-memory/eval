@@ -45,7 +45,7 @@ def run_one(prefix, prompt, model):
             workdir = Path(directory).resolve()
             output = workdir / "answer.txt"
             event_log = workdir / "events.jsonl"
-            env = {**os.environ, "PPLX_HOME": str(Path.home() / ".pplx-profiles/default-profile")}
+            env = dict(os.environ)
             options = dict(cwd=workdir, capture_output=True, text=True, encoding="utf-8", env=env)
             command = [cli, "computer", "exec"]
             help_result = subprocess.run([*command, "--help"], stdin=subprocess.DEVNULL, timeout=10, **options)

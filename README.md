@@ -38,7 +38,7 @@ python -m grounded_eval score --run experiment-01
 python -m grounded_eval records --run experiment-01
 ```
 
-Without import flags, `run-arms` and `run-judges` are the only network-capable stages. They run the Perplexity CLI in parallel with the `default-profile` profile, no project, interactions denied, and per-job timeouts. Each job starts in an empty temporary working directory, not the repository. Set `GROUNDED_EVAL_PPLX_CLI` to override `perplexity`. The arm default is `pplx_asi_opus_5_6` (`--model` overrides it); judges are `pplx_asi_gpt_6_3_astra` and `pplx_asi_gemini_neon`. Jobs save the final answer, stdout when it is JSON, the raw `.events.jsonl` stream alongside it, and model/KST/exit metadata. Answer, stdout, and event artifacts must pass credential checks. Failures return nonzero; the harness does not fabricate responses.
+Without import flags, `run-arms` and `run-judges` are the only network-capable stages. They run the Perplexity CLI in parallel no project, interactions denied, and per-job timeouts. Each job starts in an empty temporary working directory, not the repository. Set `GROUNDED_EVAL_PPLX_CLI` to override `perplexity` (set `PPLX_HOME` if using a custom profile). The arm default is `pplx_asi_opus_5_6` (`--model` overrides it); judges are `pplx_asi_gpt_6_3_astra` and `pplx_asi_gemini_neon`. Jobs save the final answer, stdout when it is JSON, the raw `.events.jsonl` stream alongside it, and model/KST/exit metadata. Answer, stdout, and event artifacts must pass credential checks. Failures return nonzero; the harness does not fabricate responses.
 
 To run the models elsewhere, send only the matching `prompts/<arm>.txt` or `judge/prompt-<solver>.txt`. Import answer files without invoking Perplexity:
 
@@ -144,3 +144,9 @@ Use only these bundled public/synthetic samples, not private book records or liv
 | RDFLib | BSD-3-Clause |
 | pySHACL | Apache-2.0 |
 | Vendored Engram Ontology v0.2.0 | CC-BY-4.0; see `vendor/engram-ontology/LICENSE-CC-BY-4.0.txt` |
+
+## exp1 Result Summary
+
+- **Accuracy (18 tasks)**: `engram` **13/18**, `plain` **14/18**, `none` **1/18**
+- **Exact McNemar**: `engram` vs `none` **p = 0.0018**; `engram` vs `plain` **p = 1.0**
+- **Grounded source quotes**: `engram` **6/14** vs `plain` **0/11**
