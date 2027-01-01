@@ -9,6 +9,9 @@ requires-python = ">=3.10"
 license = "Apache-2.0"
 dependencies = ["mcp>=1.9,<2", "rdflib>=7.1,<8", "pyshacl>=0.30,<1", "tzdata>=2024.1; platform_system == 'Windows'"]
 
+[project.scripts]
+grounded-eval = "grounded_eval.__main__:main"
+
 [project.optional-dependencies]
 test = ["pytest>=8,<10"]
 
@@ -20,7 +23,7 @@ packages = ["grounded_eval"]
 "tasks" = "grounded_eval/_data/tasks"
 
 [tool.hatch.build.targets.sdist]
-include = ["/grounded_eval", "/vendor", "/tasks", "/tests", "/README.md", "/LICENSE"]
+include = ["/grounded_eval", "/vendor", "/tasks", "/tests", "/plans", "/README.md", "/LICENSE"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]

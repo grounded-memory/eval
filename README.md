@@ -110,6 +110,29 @@ The defaults are `runs/<run>/evaluation-records.ttl` and the two vendored book-p
 
 Dry-run writes the before snapshot, projected gate report, and summaries under `runs/<run>/loop/` (override with `--out-dir`), but no updated Turtle. `--apply` also writes the updated memory, the rerun and RDF isomorphism check, and the after snapshot and MCP diff with version history. The inputs are never changed. Use a fresh output directory to keep artifacts from different invocations separate.
 
+## 수능 국어 출제 평가 계획 및 하네스
+
+[사전등록안](plans/suneung_korean_eval_plan.md): 같은 명세의 `with-memory`와 `without-memory` 초안을 짝지어 블라인드 풀이 불일치와 교수님 수정 횟수를 비교한다. `plain-notes`는 선택 군이다. 하네스는 동결된 판정만 읽으며, 출제·검수 봇이나 MCP를 호출하지 않는다.
+
+```sh
+grounded-eval suneung-pilot --dry-run
+grounded-eval suneung-pilot --input /local/eval.jsonl --out-dir /local/report
+```
+
+패키지 설치 후 `grounded-eval`(또는 `python -m grounded_eval`)로 실행한다. 드라이런은 군당 12개의 합성 레코드만 사용하며 [JSON](runs/suneung_dry_run/report.json)과 [Markdown](runs/suneung_dry_run/report.md)을 `runs/suneung_dry_run/`에 쓴다. 실제 성능 결과가 아니다.
+
+입력은 JSON 배열(또는 단일 객체)이나 줄마다 객체 하나인 JSONL이다. 문항 원문 없이 다음 필드만 사용한다.
+
+| 필드 | 값 |
+|---|---|
+| `pair_id`, `arm` | 불투명한 짝 ID와 군 이름. 군마다 동일한 ID 집합, 군·짝당 한 행. |
+| `answer_key`, `review_bot_answer`, `independent_answer` | 원본 정답과 각 풀이의 선택지 번호(정수 1–5). |
+| `mismatch_cause`, `revision_count` | 불일치 시 사전등록안의 원인 하나, 일치 시 `null`; 승인까지의 실질 수정 횟수(정수 0–1000). |
+| `evidence_status`, `blinding_leak` | `pass` / `fail` / `unverified`; 누출 여부 `true` / `false`. |
+| `latency_ms`, `cost_usd` | 초안 출제 시간(ms)과 USD 비용, 유한한 음이 아닌 수. |
+
+결측 행·불완전 짝은 입력 오류다. 진행 중에는 완료 짝만 내보내고 결측은 별도 기록한다. 기본 파일럿 상한은 30쌍, `--phase confirmatory` 상한은 60쌍이다. 보고서의 `stop_rules.pause`가 참이면 실험을 중단한다(보고서 생성 자체는 성공이므로 종료 코드 0). 하네스는 독립 근거 검증이나 운영 기록 검토를 대신하지 않는다. 입력과 실측 보고서는 저장소 밖에 보관한다.
+
 ## Privacy and licenses
 
 Use only these bundled public/synthetic samples, not private book records or live backends. `runs/` is not Git-ignored. Inspect artifacts before sharing or committing; retain raw Perplexity JSON only if free of secrets. Credential filtering is a first pass and cannot detect arbitrary private data.
