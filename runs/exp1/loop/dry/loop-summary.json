@@ -1,0 +1,376 @@
+{
+  "run": "exp1",
+  "mode": "dry-run",
+  "counts": {
+    "before": {
+      "engrams_by_status": {
+        "candidate": 0,
+        "active": 22,
+        "archived": 2
+      },
+      "engram_versions": 6,
+      "reconsolidations": 6
+    },
+    "after": {
+      "engrams_by_status": {
+        "candidate": 0,
+        "active": 22,
+        "archived": 2
+      },
+      "engram_versions": 19,
+      "reconsolidations": 19
+    }
+  },
+  "gates": [
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/0",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-02",
+      "decision": "promoted",
+      "trusted": true,
+      "before": {
+        "status": "active",
+        "strength": 0.6
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.7
+      },
+      "version": "https://grounded-memory.org/eval/run/exp1/gate/0/loop/version",
+      "reconsolidation": "https://grounded-memory.org/eval/run/exp1/gate/0/loop/reconsolidation",
+      "outcome": "reinforced"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/1",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-03",
+      "decision": "promoted",
+      "trusted": true,
+      "before": {
+        "status": "active",
+        "strength": 0.6
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.7
+      },
+      "version": "https://grounded-memory.org/eval/run/exp1/gate/1/loop/version",
+      "reconsolidation": "https://grounded-memory.org/eval/run/exp1/gate/1/loop/reconsolidation",
+      "outcome": "reinforced"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/10",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-06",
+      "decision": "held",
+      "trusted": false,
+      "before": {
+        "status": "active",
+        "strength": 0.65
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.65
+      },
+      "version": null,
+      "reconsolidation": null,
+      "outcome": "held: no change"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/11",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-07",
+      "decision": "held",
+      "trusted": false,
+      "before": {
+        "status": "active",
+        "strength": 0.65
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.65
+      },
+      "version": null,
+      "reconsolidation": null,
+      "outcome": "held: no change"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/12",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-08",
+      "decision": "held",
+      "trusted": false,
+      "before": {
+        "status": "active",
+        "strength": 0.65
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.65
+      },
+      "version": null,
+      "reconsolidation": null,
+      "outcome": "held: no change"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/13",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-09",
+      "decision": "promoted",
+      "trusted": true,
+      "before": {
+        "status": "active",
+        "strength": 0.6
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.7
+      },
+      "version": "https://grounded-memory.org/eval/run/exp1/gate/13/loop/version",
+      "reconsolidation": "https://grounded-memory.org/eval/run/exp1/gate/13/loop/reconsolidation",
+      "outcome": "reinforced"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/14",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-10",
+      "decision": "held",
+      "trusted": false,
+      "before": {
+        "status": "active",
+        "strength": 0.6
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.6
+      },
+      "version": null,
+      "reconsolidation": null,
+      "outcome": "held: no change"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/15",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/proc-question-review-02",
+      "decision": "promoted",
+      "trusted": true,
+      "before": {
+        "status": "active",
+        "strength": 0.6
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.7
+      },
+      "version": "https://grounded-memory.org/eval/run/exp1/gate/15/loop/version",
+      "reconsolidation": "https://grounded-memory.org/eval/run/exp1/gate/15/loop/reconsolidation",
+      "outcome": "reinforced"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/16",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/proc-question-review-03",
+      "decision": "promoted",
+      "trusted": true,
+      "before": {
+        "status": "active",
+        "strength": 0.75
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.85
+      },
+      "version": "https://grounded-memory.org/eval/run/exp1/gate/16/loop/version",
+      "reconsolidation": "https://grounded-memory.org/eval/run/exp1/gate/16/loop/reconsolidation",
+      "outcome": "reinforced"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/17",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/proc-question-review-04",
+      "decision": "held",
+      "trusted": false,
+      "before": {
+        "status": "active",
+        "strength": 0.65
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.65
+      },
+      "version": null,
+      "reconsolidation": null,
+      "outcome": "held: no change"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/18",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/proc-question-review-05",
+      "decision": "promoted",
+      "trusted": true,
+      "before": {
+        "status": "active",
+        "strength": 0.65
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.75
+      },
+      "version": "https://grounded-memory.org/eval/run/exp1/gate/18/loop/version",
+      "reconsolidation": "https://grounded-memory.org/eval/run/exp1/gate/18/loop/reconsolidation",
+      "outcome": "reinforced"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/19",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/proc-question-review-06",
+      "decision": "held",
+      "trusted": false,
+      "before": {
+        "status": "active",
+        "strength": 0.65
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.65
+      },
+      "version": null,
+      "reconsolidation": null,
+      "outcome": "held: no change"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/2",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-04",
+      "decision": "promoted",
+      "trusted": true,
+      "before": {
+        "status": "active",
+        "strength": 0.6
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.7
+      },
+      "version": "https://grounded-memory.org/eval/run/exp1/gate/2/loop/version",
+      "reconsolidation": "https://grounded-memory.org/eval/run/exp1/gate/2/loop/reconsolidation",
+      "outcome": "reinforced"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/3",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-05",
+      "decision": "promoted",
+      "trusted": true,
+      "before": {
+        "status": "active",
+        "strength": 0.6
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.7
+      },
+      "version": "https://grounded-memory.org/eval/run/exp1/gate/3/loop/version",
+      "reconsolidation": "https://grounded-memory.org/eval/run/exp1/gate/3/loop/reconsolidation",
+      "outcome": "reinforced"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/4",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-06",
+      "decision": "promoted",
+      "trusted": true,
+      "before": {
+        "status": "active",
+        "strength": 0.6
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.7
+      },
+      "version": "https://grounded-memory.org/eval/run/exp1/gate/4/loop/version",
+      "reconsolidation": "https://grounded-memory.org/eval/run/exp1/gate/4/loop/reconsolidation",
+      "outcome": "reinforced"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/5",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/err-question-review-02",
+      "decision": "promoted",
+      "trusted": true,
+      "before": {
+        "status": "active",
+        "strength": 0.6
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.7
+      },
+      "version": "https://grounded-memory.org/eval/run/exp1/gate/5/loop/version",
+      "reconsolidation": "https://grounded-memory.org/eval/run/exp1/gate/5/loop/reconsolidation",
+      "outcome": "reinforced"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/6",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-02",
+      "decision": "promoted",
+      "trusted": true,
+      "before": {
+        "status": "active",
+        "strength": 0.75
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.85
+      },
+      "version": "https://grounded-memory.org/eval/run/exp1/gate/6/loop/version",
+      "reconsolidation": "https://grounded-memory.org/eval/run/exp1/gate/6/loop/reconsolidation",
+      "outcome": "reinforced"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/7",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-03",
+      "decision": "held",
+      "trusted": false,
+      "before": {
+        "status": "active",
+        "strength": 0.75
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.75
+      },
+      "version": null,
+      "reconsolidation": null,
+      "outcome": "held: no change"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/8",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-04",
+      "decision": "promoted",
+      "trusted": true,
+      "before": {
+        "status": "active",
+        "strength": 0.65
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.75
+      },
+      "version": "https://grounded-memory.org/eval/run/exp1/gate/8/loop/version",
+      "reconsolidation": "https://grounded-memory.org/eval/run/exp1/gate/8/loop/reconsolidation",
+      "outcome": "reinforced"
+    },
+    {
+      "gate": "https://grounded-memory.org/eval/run/exp1/gate/9",
+      "subject": "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-05",
+      "decision": "promoted",
+      "trusted": true,
+      "before": {
+        "status": "active",
+        "strength": 0.65
+      },
+      "after": {
+        "status": "active",
+        "strength": 0.75
+      },
+      "version": "https://grounded-memory.org/eval/run/exp1/gate/9/loop/version",
+      "reconsolidation": "https://grounded-memory.org/eval/run/exp1/gate/9/loop/reconsolidation",
+      "outcome": "reinforced"
+    }
+  ],
+  "feedback": [
+    {
+      "feedback": "https://grounded-memory.org/eval/run/exp1/feedback/0",
+      "outcome": "untrusted: not applied",
+      "applied": false
+    }
+  ],
+  "shacl": true,
+  "idempotency": null,
+  "mcp_diff": null
+}

@@ -10,6 +10,7 @@ import sys
 
 from .data import ARM_MODEL, PACKAGE, read_json
 from .judging import make_judge_prompts
+from .loop import loop
 from .prepare import prepare
 from .records import records
 from .runner import import_responses, run_arms, run_judges
@@ -29,7 +30,7 @@ def repository_root():
 def main(argv=None):
     parser = argparse.ArgumentParser(prog="python -m grounded_eval")
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("prepare", "run-arms", "make-judge-prompts", "run-judges", "score", "records"):
+    for name in ("prepare", "run-arms", "make-judge-prompts", "run-judges", "score", "records", "loop"):
         cmd = commands.add_parser(name)
         cmd.add_argument("--run", required=True, help="run directory name within runs/")
         if name in ("run-arms", "run-judges"):
@@ -40,6 +41,13 @@ def main(argv=None):
             cmd.add_argument("--seed", type=int, default=42)
         if name == "records":
             cmd.add_argument("--feedback", type=Path, help="JSON array of untrusted feedback")
+        if name == "loop":
+            cmd.add_argument("--memory", type=Path, action="append", help="input Turtle (repeatable)")
+            cmd.add_argument("--records", type=Path, help="evaluation records Turtle")
+            cmd.add_argument("--out-dir", type=Path, help="output directory (default: runs/<run>/loop)")
+            cmd.add_argument("--apply", action="store_true", help="write and verify updated Turtle")
+            cmd.add_argument("--process-miner-python", help="Python executable with grounded_process_miner")
+            cmd.add_argument("--timestamp", help="ISO timestamp passed to apply-gates")
     args = parser.parse_args(argv)
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", args.run):
         parser.error("--run must be a simple directory name")
@@ -56,6 +64,10 @@ def main(argv=None):
             print(f"Wrote {run / 'results.json'} and {run / 'results.md'}")
         elif args.command == "records":
             print(json.dumps(records(run, args.feedback)))
+        elif args.command == "loop":
+            out = loop(run, memory=args.memory, records=args.records, out_dir=args.out_dir, apply=args.apply,
+                       process_miner_python=args.process_miner_python, timestamp=args.timestamp)
+            print(f"Wrote {out / 'loop-summary.json'} and {out / 'loop-summary.md'}")
         else:
             judges = args.command == "run-judges"
             if args.import_response:

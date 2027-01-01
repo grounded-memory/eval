@@ -4,7 +4,11 @@ from pathlib import Path
 import subprocess
 import sys
 
+import importlib.util
 import pytest
+
+HAS_MEMORY_STORE = importlib.util.find_spec("grounded_memory_store") is not None
+REQUIRES_MEMORY_STORE = pytest.mark.skipif(not HAS_MEMORY_STORE, reason="grounded_memory_store is not installed")
 
 from grounded_eval import recall_bench as rb
 
@@ -115,6 +119,7 @@ def test_controls_keep_every_policy_claim(cases):
             assert claim.expected == (rb.RETRACTED if unrelated else rb.SUPPORTED)
 
 
+@REQUIRES_MEMORY_STORE
 def test_recall_memory_has_no_errors(results):
     arm = results["arms"]["recall-memory"]
     assert arm["cases"] == 100
@@ -126,6 +131,7 @@ def test_recall_memory_has_no_errors(results):
     assert 0 < latency["mean"] <= latency["max"]
 
 
+@REQUIRES_MEMORY_STORE
 def test_recall_memory_arm_calls_the_real_engine(monkeypatch, cases):
     import grounded_memory_store as engine
     calls = Counter()
@@ -139,6 +145,7 @@ def test_recall_memory_arm_calls_the_real_engine(monkeypatch, cases):
                      "recall_source": 100, "reverify_pending": 100}
 
 
+@REQUIRES_MEMORY_STORE
 def test_scorer_detects_a_broken_engine(monkeypatch, cases):
     """The zero-error result must depend on the engine, not on the scorer."""
     import grounded_memory_store as engine
@@ -150,6 +157,7 @@ def test_scorer_detects_a_broken_engine(monkeypatch, cases):
     assert rb.evaluate_arm(rb.RecallMemoryArm(), cases)["retracted_claims_left"] > 0
 
 
+@REQUIRES_MEMORY_STORE
 def test_plain_notes_leaks_derived_claims_and_loses_siblings(results, cases):
     arm = results["arms"]["plain-notes"]
     derived = [c for case in cases for c in case.claims if c.expected == rb.RETRACTED and c.derived_from]
@@ -168,6 +176,7 @@ def test_plain_notes_leaks_derived_claims_and_loses_siblings(results, cases):
         rb.PlainNotesArm("other")
 
 
+@REQUIRES_MEMORY_STORE
 def test_memory_less_loses_everything(results):
     arm = results["arms"]["memory-less"]
     assert arm["retracted_claims_left"] == 0
@@ -197,6 +206,7 @@ def test_adapter_stubs(monkeypatch, adapter, package):
     assert adapter().status()["status"] == "installed_not_run"
 
 
+@REQUIRES_MEMORY_STORE
 def test_cli_writes_results_and_report(tmp_path):
     out = tmp_path / "nested" / "bench"
     subprocess.run([sys.executable, "-m", "grounded_eval.recall_bench", "--cases", "100", "--out", str(out)],
@@ -214,6 +224,7 @@ def test_cli_writes_results_and_report(tmp_path):
         assert text in report
 
 
+@REQUIRES_MEMORY_STORE
 def test_cli_supports_small_runs_and_rejects_zero(tmp_path):
     assert rb.main(["--cases", "1", "--out", str(tmp_path)]) == 0
     with pytest.raises(SystemExit):

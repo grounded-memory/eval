@@ -97,6 +97,19 @@ The **synthetic dataset (100 cases, seed 42)** has 36 full retractions with 1–
 
 The cases follow the engine's own lineage rule and supply correct quotes and links, so a perfect score shows that the mechanism works as designed, not how it performs on real policies. The report lists the other limitations.
 
+## Improvement loop
+
+Use a local process-miner installation that provides `apply-gates`. Select its Python with `--process-miner-python` or `GROUNDED_PROCESS_MINER_PYTHON` (default `python`). No model or live memory backend is used.
+
+```sh
+python -m grounded_eval loop --run exp1 --timestamp 2027-01-01T00:00:00Z
+python -m grounded_eval loop --run exp1 --timestamp 2027-01-01T00:00:00Z --apply
+```
+
+The defaults are `runs/<run>/evaluation-records.ttl` and the two vendored book-pipeline and question-review Turtle files. Override them with `--records` and repeatable `--memory`. Pass `--timestamp` for a fixed snapshot time, including for older records without a run timestamp. MCP reads exactly the memory inputs and the applied output, scoped as `dev-agent` via `GROUNDED_MCP_TOKEN_DEV_AGENT` (or a synthetic token for the isolated local server).
+
+Dry-run writes the before snapshot, projected gate report, and summaries under `runs/<run>/loop/` (override with `--out-dir`), but no updated Turtle. `--apply` also writes the updated memory, the rerun and RDF isomorphism check, and the after snapshot and MCP diff with version history. The inputs are never changed. Use a fresh output directory to keep artifacts from different invocations separate.
+
 ## Privacy and licenses
 
 Use only these bundled public/synthetic samples, not private book records or live backends. `runs/` is not Git-ignored. Inspect artifacts before sharing or committing; retain raw Perplexity JSON only if free of secrets. Credential filtering is a first pass and cannot detect arbitrary private data.

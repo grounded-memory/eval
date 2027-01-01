@@ -1,0 +1,418 @@
+{
+  "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-02": {
+    "before": {
+      "status": "active",
+      "strength": 0.6,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.7,
+      "previousVersionCount": 1
+    },
+    "changed": true,
+    "previousVersions": {
+      "before": [],
+      "after": [
+        {
+          "versionId": "https://grounded-memory.org/eval/run/exp1/gate/0/loop/version",
+          "content": "Observed 2 occurrences of repeated error: checks. Error codes: margin_violation.",
+          "generatedAtTime": "2027-01-01T16:22:04+09:00",
+          "status": "active",
+          "strength": 0.6
+        }
+      ]
+    }
+  },
+  "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-03": {
+    "before": {
+      "status": "active",
+      "strength": 0.6,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.7,
+      "previousVersionCount": 1
+    },
+    "changed": true,
+    "previousVersions": {
+      "before": [],
+      "after": [
+        {
+          "versionId": "https://grounded-memory.org/eval/run/exp1/gate/1/loop/version",
+          "content": "Observed 2 occurrences of rework cycle: blind_solve -> editing -> blind_solve. Error codes: answer_mismatch.",
+          "generatedAtTime": "2027-01-01T16:22:04+09:00",
+          "status": "active",
+          "strength": 0.6
+        }
+      ]
+    }
+  },
+  "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-04": {
+    "before": {
+      "status": "active",
+      "strength": 0.6,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.7,
+      "previousVersionCount": 1
+    },
+    "changed": true,
+    "previousVersions": {
+      "before": [],
+      "after": [
+        {
+          "versionId": "https://grounded-memory.org/eval/run/exp1/gate/2/loop/version",
+          "content": "Observed 2 occurrences of rework cycle: build -> checks -> build. Error codes: margin_violation.",
+          "generatedAtTime": "2027-01-01T16:22:04+09:00",
+          "status": "active",
+          "strength": 0.6
+        }
+      ]
+    }
+  },
+  "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-05": {
+    "before": {
+      "status": "active",
+      "strength": 0.6,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.7,
+      "previousVersionCount": 1
+    },
+    "changed": true,
+    "previousVersions": {
+      "before": [],
+      "after": [
+        {
+          "versionId": "https://grounded-memory.org/eval/run/exp1/gate/3/loop/version",
+          "content": "Observed 2 occurrences of rework cycle: checks -> build -> checks. Error codes: margin_violation.",
+          "generatedAtTime": "2027-01-01T16:22:04+09:00",
+          "status": "active",
+          "strength": 0.6
+        }
+      ]
+    }
+  },
+  "https://grounded-memory.org/process-miner/run#engram/err-book-pipeline-06": {
+    "before": {
+      "status": "active",
+      "strength": 0.6,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.7,
+      "previousVersionCount": 1
+    },
+    "changed": true,
+    "previousVersions": {
+      "before": [],
+      "after": [
+        {
+          "versionId": "https://grounded-memory.org/eval/run/exp1/gate/4/loop/version",
+          "content": "Observed 2 occurrences of rework cycle: editing -> blind_solve -> editing. Error codes: answer_mismatch.",
+          "generatedAtTime": "2027-01-01T16:22:04+09:00",
+          "status": "active",
+          "strength": 0.6
+        }
+      ]
+    }
+  },
+  "https://grounded-memory.org/process-miner/run#engram/err-question-review-02": {
+    "before": {
+      "status": "active",
+      "strength": 0.6,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.7,
+      "previousVersionCount": 1
+    },
+    "changed": true,
+    "previousVersions": {
+      "before": [],
+      "after": [
+        {
+          "versionId": "https://grounded-memory.org/eval/run/exp1/gate/5/loop/version",
+          "content": "Observed 2 occurrences of repeated error: mismatch. Error codes: ambiguous_stem.",
+          "generatedAtTime": "2027-01-01T16:22:04+09:00",
+          "status": "active",
+          "strength": 0.6
+        }
+      ]
+    }
+  },
+  "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-02": {
+    "before": {
+      "status": "active",
+      "strength": 0.75,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.85,
+      "previousVersionCount": 1
+    },
+    "changed": true,
+    "previousVersions": {
+      "before": [],
+      "after": [
+        {
+          "versionId": "https://grounded-memory.org/eval/run/exp1/gate/6/loop/version",
+          "content": "checks directly followed build in 5 object-trace transitions.",
+          "generatedAtTime": "2027-01-01T16:22:04+09:00",
+          "status": "active",
+          "strength": 0.75
+        }
+      ]
+    }
+  },
+  "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-03": {
+    "before": {
+      "status": "active",
+      "strength": 0.75,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.75,
+      "previousVersionCount": 0
+    },
+    "changed": false
+  },
+  "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-04": {
+    "before": {
+      "status": "active",
+      "strength": 0.65,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.75,
+      "previousVersionCount": 1
+    },
+    "changed": true,
+    "previousVersions": {
+      "before": [],
+      "after": [
+        {
+          "versionId": "https://grounded-memory.org/eval/run/exp1/gate/8/loop/version",
+          "content": "build directly followed blind_solve in 3 object-trace transitions.",
+          "generatedAtTime": "2027-01-01T16:22:04+09:00",
+          "status": "active",
+          "strength": 0.65
+        }
+      ]
+    }
+  },
+  "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-05": {
+    "before": {
+      "status": "active",
+      "strength": 0.65,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.75,
+      "previousVersionCount": 1
+    },
+    "changed": true,
+    "previousVersions": {
+      "before": [],
+      "after": [
+        {
+          "versionId": "https://grounded-memory.org/eval/run/exp1/gate/9/loop/version",
+          "content": "editing directly followed outsourcing_round in 3 object-trace transitions.",
+          "generatedAtTime": "2027-01-01T16:22:04+09:00",
+          "status": "active",
+          "strength": 0.65
+        }
+      ]
+    }
+  },
+  "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-06": {
+    "before": {
+      "status": "active",
+      "strength": 0.65,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.65,
+      "previousVersionCount": 0
+    },
+    "changed": false
+  },
+  "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-07": {
+    "before": {
+      "status": "active",
+      "strength": 0.65,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.65,
+      "previousVersionCount": 0
+    },
+    "changed": false
+  },
+  "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-08": {
+    "before": {
+      "status": "active",
+      "strength": 0.65,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.65,
+      "previousVersionCount": 0
+    },
+    "changed": false
+  },
+  "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-09": {
+    "before": {
+      "status": "active",
+      "strength": 0.6,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.7,
+      "previousVersionCount": 1
+    },
+    "changed": true,
+    "previousVersions": {
+      "before": [],
+      "after": [
+        {
+          "versionId": "https://grounded-memory.org/eval/run/exp1/gate/13/loop/version",
+          "content": "editing directly followed blind_solve in 2 object-trace transitions.",
+          "generatedAtTime": "2027-01-01T16:22:04+09:00",
+          "status": "active",
+          "strength": 0.6
+        }
+      ]
+    }
+  },
+  "https://grounded-memory.org/process-miner/run#engram/proc-book-pipeline-10": {
+    "before": {
+      "status": "active",
+      "strength": 0.6,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.6,
+      "previousVersionCount": 0
+    },
+    "changed": false
+  },
+  "https://grounded-memory.org/process-miner/run#engram/proc-question-review-02": {
+    "before": {
+      "status": "active",
+      "strength": 0.6,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.7,
+      "previousVersionCount": 1
+    },
+    "changed": true,
+    "previousVersions": {
+      "before": [],
+      "after": [
+        {
+          "versionId": "https://grounded-memory.org/eval/run/exp1/gate/15/loop/version",
+          "content": "Observed this sequence for 2 question objects: draft -> blind_solve.",
+          "generatedAtTime": "2027-01-01T16:22:04+09:00",
+          "status": "active",
+          "strength": 0.6
+        }
+      ]
+    }
+  },
+  "https://grounded-memory.org/process-miner/run#engram/proc-question-review-03": {
+    "before": {
+      "status": "active",
+      "strength": 0.75,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.85,
+      "previousVersionCount": 1
+    },
+    "changed": true,
+    "previousVersions": {
+      "before": [],
+      "after": [
+        {
+          "versionId": "https://grounded-memory.org/eval/run/exp1/gate/16/loop/version",
+          "content": "blind_solve directly followed draft in 5 object-trace transitions.",
+          "generatedAtTime": "2027-01-01T16:22:04+09:00",
+          "status": "active",
+          "strength": 0.75
+        }
+      ]
+    }
+  },
+  "https://grounded-memory.org/process-miner/run#engram/proc-question-review-04": {
+    "before": {
+      "status": "active",
+      "strength": 0.65,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.65,
+      "previousVersionCount": 0
+    },
+    "changed": false
+  },
+  "https://grounded-memory.org/process-miner/run#engram/proc-question-review-05": {
+    "before": {
+      "status": "active",
+      "strength": 0.65,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.75,
+      "previousVersionCount": 1
+    },
+    "changed": true,
+    "previousVersions": {
+      "before": [],
+      "after": [
+        {
+          "versionId": "https://grounded-memory.org/eval/run/exp1/gate/18/loop/version",
+          "content": "revision directly followed mismatch in 3 object-trace transitions.",
+          "generatedAtTime": "2027-01-01T16:22:04+09:00",
+          "status": "active",
+          "strength": 0.65
+        }
+      ]
+    }
+  },
+  "https://grounded-memory.org/process-miner/run#engram/proc-question-review-06": {
+    "before": {
+      "status": "active",
+      "strength": 0.65,
+      "previousVersionCount": 0
+    },
+    "after": {
+      "status": "active",
+      "strength": 0.65,
+      "previousVersionCount": 0
+    },
+    "changed": false
+  }
+}
